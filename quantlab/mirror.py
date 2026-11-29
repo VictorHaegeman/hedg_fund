@@ -97,12 +97,48 @@ def _stop_body(sym: str, qty: int, stop: float) -> dict:
             "client_order_id": f"{STOP_TAG}-{sym}-{datetime.now(timezone.utc):%Y%m%d%H%M%S%f}"[:48]}
 
 
-def cancel_fund_stops(client: Alpaca, managed: set[str], sleep=time.sleep) -> int:
+def _wanted_stops(account: Account, prices: dict[str, float], held: dict[str, float],
+                  scale: float) -> dict[str, tuple[int, float]]:
+    """Stop voulu par position (symbole Alpaca → (parts entières, prix)), sans ordre ce soir."""
+    out = {}
+    for sym in account.positions:
+        stop = _valid_stop(account, sym, prices)
+        psym = position_symbol(sym)
+        qty = int(min(float(held.get(psym, 0.0)), account.positions[sym]["shares"] * scale))
+        if stop is not None and qty >= 1:
+            out[psym] = (qty, stop)
+    return out
+
+
+def correct_stops(orders: list[dict], wanted: dict[str, tuple[int, float]]) -> dict[str, str]:
+    """Stops du fonds déjà ouverts ET identiques au stop voulu (même quantité, même prix) :
+    on les garde au lieu de les annuler/reposer. Chez Alpaca l'annulation n'est souvent pas
+    finie au moment de reposer : le stop restait « en attente » et n'était pas reposé, donc
+    une séance sur deux sans stop (logs du 17 au 28/11). Renvoie {symbole: id d'ordre}."""
+    keep = {}
+    for o in orders:
+        sym = o.get("symbol", "").replace("/", "")
+        if o.get("type") != "stop" or o.get("side") != "sell" or sym in keep or sym not in wanted:
+            continue
+        qty, stop = wanted[sym]
+        try:
+            same = (float(o.get("qty") or 0) == qty
+                    and abs(float(o.get("stop_price") or 0) - stop) < 0.005)
+        except (TypeError, ValueError):
+            same = False
+        if same:
+            keep[sym] = o["id"]
+    return keep
+
+
+def cancel_fund_stops(client: Alpaca, managed: set[str], sleep=time.sleep,
+                      keep: set[str] = frozenset()) -> int:
     """Annule les ordres stop de vente du fonds encore ouverts (ils sont reposés après le
-    rééquilibrage, à la bonne quantité). Ne touche pas aux ordres de la poche IA."""
+    rééquilibrage, à la bonne quantité), sauf ceux de `keep` (déjà corrects).
+    Ne touche pas aux ordres de la poche IA."""
     ids = [o["id"] for o in client.open_orders()
            if o.get("type") == "stop" and o.get("side") == "sell"
-           and o.get("symbol", "").replace("/", "") in managed]
+           and o.get("symbol", "").replace("/", "") in managed and o["id"] not in keep]
     for oid in ids:
         try:
             client.cancel_order(oid)
@@ -227,13 +263,26 @@ def mirror_report(client: Alpaca | None, account: Account, prices: dict[str, flo
         acct = client.account()
         positions = {p["symbol"]: float(p["qty"]) for p in client.positions()}
         managed = managed_universe(account, universe, protected)
+        fund_eq = account.equity(prices)
+        scale = float(acct["equity"]) * (1 - reserve) / fund_eq if fund_eq > 0 else 1.0
+        mset = {position_symbol(s) for s in managed}
+        kept = {}
         try:
-            n = cancel_fund_stops(client, {position_symbol(s) for s in managed}, sleep=sleep)
+            wanted = {k: v for k, v in _wanted_stops(account, prices, positions, scale).items()
+                      if k in mset}
+            kept = correct_stops(client.open_orders(), wanted)
+            n = cancel_fund_stops(client, mset, sleep=sleep, keep=set(kept.values()))
+            if kept:
+                lines.append(f"  Stop(s) Alpaca du fonds déjà corrects, gardés : "
+                             f"{', '.join(sorted(kept))}")
             if n:
                 lines.append(f"  {n} stop(s) Alpaca du fonds annulé(s) pour être reposés")
         except AlpacaError as e:
             lines.append(f"  [!] stops Alpaca non annulés : {str(e)[:100]}")
-        pending = {o["symbol"].replace("/", "") for o in client.open_orders()}
+        open_now = client.open_orders()
+        pending = {o["symbol"].replace("/", "") for o in open_now}
+        # symboles dont le seul ordre ouvert est le stop gardé : pas « en attente » d'exécution
+        waiting = {o["symbol"].replace("/", "") for o in open_now if o["id"] not in set(kept.values())}
         try:
             out = stopped_out(client, account)
         except Exception:
@@ -243,13 +292,11 @@ def mirror_report(client: Alpaca | None, account: Account, prices: dict[str, flo
         actions = plan_mirror(account, prices, managed, positions, float(acct["equity"]),
                               pending | out, reserve)
         lines += execute_mirror(client, actions, account, prices) or ["  Alpaca déjà aligné sur le fonds."]
-        fund_eq = account.equity(prices)
-        scale = float(acct["equity"]) * (1 - reserve) / fund_eq if fund_eq > 0 else 1.0
         lines += place_stops(client, account, prices, positions, actions, skip=pending | out,
                              scale=scale)
-        if pending:
+        if waiting:
             lines.append(f"  Ordres en attente (exécution à l'ouverture) : "
-                         f"{', '.join(sorted(pending))}")
+                         f"{', '.join(sorted(waiting))}")
         lines.append(f"  Équité Alpaca : {float(acct['equity']):,.2f} $ | "
                      f"cash {float(acct['cash']):,.2f} $")
     except Exception as e:

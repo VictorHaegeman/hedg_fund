@@ -1535,6 +1535,35 @@ def test_mirror_places_real_stops_at_alpaca(tmp_path):
     assert [o["qty"] for o in c2.orders if o["symbol"] == "SPY"] == ["10"]
 
 
+def test_mirror_keeps_correct_stops_instead_of_cancelling(tmp_path):
+    """Stop du fonds déjà correct (même quantité, même prix) : gardé, pas d'annulation ni de
+    doublon. Bug vu du 17 au 28/11 : l'annulation n'était pas finie, le stop restait « en
+    attente » et n'était pas reposé → une séance sur deux sans stop chez Alpaca."""
+    from quantlab import broker as bk
+    from quantlab import mirror as mr
+    acc = bk.load_account(str(tmp_path / "a.json"), capital=100_000)
+    bk.buy(acc, "AAA", 100.0, 95.0, None, "trend", "2026-11-02", risk_pct=1.0, equity=100_000)
+    bk.buy(acc, "BBB", 50.0, 48.0, None, "trend", "2026-11-02", risk_pct=1.0, equity=100_000)
+    prices = {"AAA": 100.0, "BBB": 50.0}
+    c = FakeAlpaca(equity=acc.equity(prices))
+    qa, qb = int(acc.positions["AAA"]["shares"]), int(acc.positions["BBB"]["shares"])
+    c.pos = {"AAA": {"qty": str(acc.positions["AAA"]["shares"])},
+             "BBB": {"qty": str(acc.positions["BBB"]["shares"])}}
+    c.open_list = [{"id": "ok", "type": "stop", "side": "sell", "symbol": "AAA",
+                    "qty": str(qa), "stop_price": "95.00"},
+                   {"id": "dup", "type": "stop", "side": "sell", "symbol": "AAA",
+                    "qty": str(qa), "stop_price": "95.00"},
+                   {"id": "bad", "type": "stop", "side": "sell", "symbol": "BBB",
+                    "qty": str(qb), "stop_price": "47.00"}]
+    out = mr.mirror_report(c, acc, prices, ["AAA", "BBB"], sleep=lambda s: None)
+    assert sorted(c.cancelled) == ["bad", "dup"]          # le bon stop AAA n'est pas annulé
+    assert [o["id"] for o in c.open_list] == ["ok"]
+    stops = [o for o in c.orders if o.get("type") == "stop"]
+    assert [(o["symbol"], o["stop_price"]) for o in stops] == [("BBB", "48.00")]  # pas de doublon AAA
+    assert "déjà corrects, gardés : AAA" in out
+    assert "en attente" not in out                     # un stop gardé n'est pas un ordre en attente
+
+
 def test_ai_chain_wait_never_stops():
     from datetime import datetime, timezone
     from quantlab import ai_trader as ai
