@@ -1,17 +1,16 @@
 {
-  "updated_at": "2026-11-29T00:01:10",
+  "updated_at": "2026-11-29T06:01:15",
   "source": "Benzinga via Alpaca (gratuit)",
   "ideas": [
     {
       "symbol": "SPGI",
-      "mentions": 3,
+      "mentions": 2,
       "headlines": [
         "S&P Global Ratings Upgrades Uzbekneftegaz to BB",
-        "S&P Global Revises France's Outlook to Negative",
-        "S&P Global Ratings Upgrades Sri Lanka's Sovereign Credit Rating"
+        "S&P Global Revises France's Outlook to Negative"
       ],
       "last_at": "2026-11-28T14:01:36Z",
-      "sentiment": 0.6666666666666666,
+      "sentiment": 0.5,
       "price": 461.24,
       "adv_usd": 654349103.1349182,
       "chg_5d": 4.4,
@@ -20,34 +19,11 @@
       "trend": "haussiere",
       "hv": 0.28009198622392595,
       "niche": false,
-      "score": 6.653,
-      "why": "Les upgrades de notation de S&P pour l'Ouzbékistan et le Sri Lanka ainsi que la révision à la baisse de la perspective française attirent l'attention.",
-      "risk": "Le risque réside dans la détérioration possible de la conjoncture française qui pourrait affecter les notations futures.",
-      "why_en": "S&P's upgrades for Uzbekistan and Sri Lanka and the downgrade of France's outlook draw attention.",
-      "risk_en": "The risk lies in a potential further weakening of France's economic outlook that could impact future ratings."
-    },
-    {
-      "symbol": "MCO",
-      "mentions": 2,
-      "headlines": [
-        "Moody's Upgrades Vietnam's Sovereign Rating to Ba1",
-        "Moody's Upgrades Vietnam's Sovereign Credit Rating to Ba1"
-      ],
-      "last_at": "2026-11-27T21:31:26Z",
-      "sentiment": 1.0,
-      "price": 487.94,
-      "adv_usd": 420781942.151947,
-      "chg_5d": 3.6,
-      "chg_20d": 0.0,
-      "rsi": 49.1,
-      "trend": "neutre",
-      "hv": 0.3231598146263885,
-      "niche": false,
-      "score": 5.917,
-      "why": "Moody's a relevé la note souveraine du Vietnam, signalant une amélioration de la solvabilité du pays.",
-      "risk": "Un revirement de la situation macroéconomique vietnamienne pourrait entraîner une nouvelle révision à la baisse.",
-      "why_en": "Moody's upgraded Vietnam's sovereign rating, indicating improved creditworthiness.",
-      "risk_en": "A deterioration in Vietnam's macro environment could lead to another downgrade."
+      "score": 5.577,
+      "why": "Les notations de S&P Global, dont la surclassement d'Uzbekneftegaz et la révision à la baisse de la perspective française, attirent l'attention.",
+      "risk": "Le risque principal réside dans une possible détérioration du crédit en Europe et dans les marchés émergents.",
+      "why_en": "S&P Global's ratings actions, including the upgrade of Uzbekneftegaz and the negative outlook for France, draw attention.",
+      "risk_en": "The main risk is potential credit deterioration in Europe and emerging markets."
     },
     {
       "symbol": "VZ",
@@ -68,42 +44,88 @@
       "hv": 0.14754112583664727,
       "niche": false,
       "score": 5.553,
-      "why": "Verizon annonce un partenariat avec WhatsApp, répond aux interrogations de la FCC et envisage l'acquisition de Fidium, montrant une dynamique d'expansion.",
-      "risk": "Les enquêtes réglementaires de la FCC et le coût de l'acquisition envisagée pourraient peser sur les résultats.",
-      "why_en": "Verizon announces a WhatsApp partnership, FCC responses, and a potential Fidium acquisition, indicating expansion momentum.",
-      "risk_en": "Regulatory scrutiny by the FCC and the financial burden of the acquisition could strain earnings."
+      "why": "Verizon annonce des partenariats technologiques (WhatsApp) et des acquisitions potentielles (Fidium), ce qui suscite l'intérêt.",
+      "risk": "Le risque principal est l'incertitude réglementaire liée aux enquêtes de la FCC.",
+      "why_en": "Verizon announces tech partnerships (WhatsApp) and a possible acquisition (Fidium), generating interest.",
+      "risk_en": "The main risk is regulatory uncertainty from FCC investigations."
     },
     {
-      "symbol": "TJX",
+      "symbol": "BCE",
       "mentions": 2,
       "headlines": [
-        "TJX Companies Expects Sales Momentum to Accelerate",
-        "Daiwa Adjusts Price Target on The TJX Companies, Inc."
+        "BCE Inc. Preferred Shares Ex-Dividend Date",
+        "Survey Indicates Majority of Canadians Prefer Telus to Remain Independent"
       ],
-      "last_at": "2026-11-27T22:31:43Z",
+      "last_at": "2026-11-29T02:01:40Z",
       "sentiment": 0.5,
-      "price": 143.77,
-      "adv_usd": 1137673458.3342743,
-      "chg_5d": 3.1,
-      "chg_20d": 2.0,
-      "rsi": 57.2,
+      "price": 21.92,
+      "adv_usd": 107176401.7689228,
+      "chg_5d": 2.8,
+      "chg_20d": 9.3,
+      "rsi": 57.0,
       "trend": "haussiere",
-      "hv": 0.440485558452164,
+      "hv": 0.29123357156256463,
       "niche": false,
-      "score": 5.317,
-      "why": "TJX prévoit une accélération du momentum des ventes, soutenue par un ajustement de cible de prix par Daiwa.",
-      "risk": "Une surévaluation des attentes de ventes pourrait conduire à une déception si la demande n'augmente pas comme prévu.",
-      "why_en": "TJX expects accelerating sales momentum, backed by Daiwa's price target adjustment.",
-      "risk_en": "Overly optimistic sales expectations could lead to disappointment if demand fails to materialize."
+      "score": 5.257,
+      "why": "Le versement du dividende préférentiel et le sondage montrant la préférence des Canadiens pour Telus renforcent l'attention sur BCE.",
+      "risk": "Le risque principal provient de la concurrence accrue dans le secteur des télécommunications canadien.",
+      "why_en": "The preferred dividend payout and a poll showing Canadian preference for Telus keep BCE in focus.",
+      "risk_en": "The main risk stems from heightened competition in the Canadian telecom sector."
+    },
+    {
+      "symbol": "OR",
+      "mentions": 3,
+      "headlines": [
+        "RBC Capital Initiates Coverage on OR Royalties with Buy Rating",
+        "Jefferies Upgrades L'Oréal to 'Buy' with Increased Price Target",
+        "L'Oréal Paris Launches 'Le Grand Magasin' Activation at Fondaco dei Tedeschi"
+      ],
+      "last_at": "2026-11-29T02:02:27Z",
+      "sentiment": 0.3333333333333333,
+      "price": 34.93,
+      "adv_usd": 35753966.31714821,
+      "chg_5d": 11.1,
+      "chg_20d": 4.9,
+      "rsi": 54.1,
+      "trend": "neutre",
+      "hv": 0.6132286358694428,
+      "niche": true,
+      "score": 4.773,
+      "why": "Les analystes RBC et Jefferies passent L'Oréal en recommandation d'achat avec un objectif de cours relevé, ce qui attire l'attention.",
+      "risk": "Le risque principal est la sensibilité aux fluctuations de la demande de produits de luxe en Europe et aux tensions géopolitiques.",
+      "why_en": "RBC and Jefferies upgrade L'Oréal to Buy with higher price targets, drawing attention.",
+      "risk_en": "The main risk is sensitivity to luxury demand fluctuations in Europe and geopolitical tensions."
+    },
+    {
+      "symbol": "HBAN",
+      "mentions": 2,
+      "headlines": [
+        "Huntington Adjusts Price Target on Sabra Health Care REIT",
+        "Huntington Adjusts Price Target on LTC Properties"
+      ],
+      "last_at": "2026-11-27T12:32:48Z",
+      "sentiment": 1.0,
+      "price": 15.04,
+      "adv_usd": 278454607.46031284,
+      "chg_5d": 2.2,
+      "chg_20d": -5.8,
+      "rsi": 44.1,
+      "trend": "baissiere",
+      "hv": 0.2755282194066896,
+      "niche": false,
+      "score": 4.637,
+      "why": "Huntington ajuste les objectifs de cours pour deux REIT, signalant un changement d'évaluation du secteur immobilier.",
+      "risk": "Le risque principal est la volatilité du marché immobilier commercial et les pressions sur les loyers.",
+      "why_en": "Huntington revises price targets for two REITs, indicating a reassessment of the real‑estate sector.",
+      "risk_en": "The main risk is commercial real‑estate market volatility and rent pressure."
     },
     {
       "symbol": "BLK",
-      "mentions": 5,
+      "mentions": 3,
       "headlines": [
         "BlackRock, Inc. Discloses Reduction in GB Group Voting Rights",
         "BlackRock, Inc. Files Major Holdings Notification for adidas AG",
-        "BlackRock Contending for Singapore Public Pension Fund Mandate",
-        "BlackRock Increases Voting Rights Stake in J Sainsbury PLC"
+        "BlackRock Contending for Singapore Public Pension Fund Mandate"
       ],
       "last_at": "2026-11-28T00:01:37Z",
       "sentiment": 0.0,
@@ -115,57 +137,11 @@
       "trend": "haussiere",
       "hv": 0.38628587163293104,
       "niche": false,
-      "score": 5.124,
-      "why": "BlackRock communique des changements de droits de vote, des participations majeures et une candidature pour un mandat de fonds de pension singapourien, soulignant son influence croissante.",
-      "risk": "Des conflits d'intérêts ou des pressions réglementaires liés à ces nouvelles positions pourraient affecter la réputation et la performance.",
-      "why_en": "BlackRock reports voting right reductions, major holdings, and a bid for a Singapore pension fund mandate, highlighting growing influence.",
-      "risk_en": "Potential conflicts of interest or regulatory pressure from these positions could impact reputation and performance."
-    },
-    {
-      "symbol": "OR",
-      "mentions": 2,
-      "headlines": [
-        "Jefferies Upgrades L'Oréal to 'Buy' with Increased Price Target",
-        "L'Oréal Paris Launches 'Le Grand Magasin' Activation at Fondaco dei Tedeschi"
-      ],
-      "last_at": "2026-11-28T20:01:17Z",
-      "sentiment": 0.5,
-      "price": 34.93,
-      "adv_usd": 35753966.31714821,
-      "chg_5d": 11.1,
-      "chg_20d": 4.9,
-      "rsi": 54.1,
-      "trend": "neutre",
-      "hv": 0.6132286358694428,
-      "niche": true,
-      "score": 4.697,
-      "why": "Jefferies passe L'Oréal en 'Buy' avec un objectif de cours relevé et la marque lance une activation prestigieuse à Venise, renforçant l'optimisme autour de l'action.",
-      "risk": "Une dépendance accrue aux ventes de produits de luxe en Europe pourrait exposer l'entreprise à des ralentissements économiques régionaux.",
-      "why_en": "Jefferies upgrades L'Oréal to 'Buy' with a higher price target and the brand launches a high‑profile activation in Venice, boosting optimism.",
-      "risk_en": "Increased reliance on European luxury sales could expose the company to regional economic slowdowns."
-    },
-    {
-      "symbol": "SBLK",
-      "mentions": 2,
-      "headlines": [
-        "Star Bulk Carriers Corp. Shares to Trade Ex-Dividend on Euronext Athens",
-        "Star Bulk to Join FTSE 25 Index"
-      ],
-      "last_at": "2026-11-27T16:01:35Z",
-      "sentiment": 0.5,
-      "price": 27.95,
-      "adv_usd": 42340124.0013504,
-      "chg_5d": 8.8,
-      "chg_20d": -3.3,
-      "rsi": 53.0,
-      "trend": "neutre",
-      "hv": 0.3597515561631704,
-      "niche": true,
-      "score": 4.697,
-      "why": "Star Bulk verra ses actions circuler ex-dividende à Athènes et rejoint l'indice FTSE 25, augmentant sa visibilité auprès des investisseurs.",
-      "risk": "La perte du dividende et la sensibilité aux fluctuations du marché du transport maritime pourraient peser sur le cours.",
-      "why_en": "Star Bulk's shares will trade ex‑dividend on Euronext Athens and join the FTSE 25, raising investor visibility.",
-      "risk_en": "The dividend loss and exposure to volatile bulk‑shipping market conditions could pressure the share price."
+      "score": 4.313,
+      "why": "BlackRock communique sur la réduction de droits de vote, des participations majeures et une candidature pour un mandat de fonds de pension, ce qui capte l'intérêt.",
+      "risk": "Le risque principal est la possible perte d'influence auprès des entreprises clés et la concurrence pour les mandats de fonds souverains.",
+      "why_en": "BlackRock reports voting‑rights reduction, major holdings disclosures, and a bid for a pension fund mandate, attracting interest.",
+      "risk_en": "The main risk is potential loss of influence over key companies and competition for sovereign‑fund mandates."
     },
     {
       "symbol": "T",
@@ -187,69 +163,44 @@
       "hv": 0.17727254772444384,
       "niche": false,
       "score": 4.219,
-      "why": "TELUS lance une bourse d'études de 1 M$, fait l'objet d'une ordonnance de la CRTC sur les frais et bénéficie d'une préférence publique pour son indépendance, renforçant son image sociétale.",
-      "risk": "Les exigences de la CRTC sur les frais et les éventuels coûts associés aux programmes sociaux pourraient réduire la rentabilité.",
-      "why_en": "TELUS announces a $1 M scholarship, faces a CRTC order on fees, and enjoys public preference for independence, enhancing its social image.",
-      "risk_en": "CRTC fee mandates and costs linked to social programs could compress profitability."
+      "why": "Les annonces liées à TELUS (bourse d'études, suppression de frais et préférence pour l'indépendance) retiennent l'attention des investisseurs.",
+      "risk": "Le risque principal est l'incertitude réglementaire et la pression concurrentielle dans le secteur des télécoms canadiens.",
+      "why_en": "TELUS-related news (scholarship, junk‑fee removal, and independence preference) draws investor attention.",
+      "risk_en": "The main risk is regulatory uncertainty and competitive pressure in the Canadian telecom market."
     },
     {
-      "symbol": "HBAN",
-      "mentions": 3,
-      "headlines": [
-        "Huntington Adjusts Price Target on Sabra Health Care REIT",
-        "Huntington Adjusts Price Target on LTC Properties",
-        "Huntington Adjusts Price Target on Chiron Real Estate"
-      ],
-      "last_at": "2026-11-27T12:32:48Z",
-      "sentiment": 0.6666666666666666,
-      "price": 15.04,
-      "adv_usd": 278454607.46031284,
-      "chg_5d": 2.2,
-      "chg_20d": -5.8,
-      "rsi": 44.1,
-      "trend": "baissiere",
-      "hv": 0.2755282194066896,
-      "niche": false,
-      "score": 4.213,
-      "why": "Huntington ajuste les objectifs de cours de plusieurs REIT, reflétant une réévaluation du secteur immobilier commercial.",
-      "risk": "Une détérioration du marché immobilier ou des taux d'intérêt plus élevés pourrait nuire aux performances des REIT concernés.",
-      "why_en": "Huntington updates price targets for several REITs, reflecting a reassessment of the commercial real‑estate sector.",
-      "risk_en": "A weakening real‑estate market or rising interest rates could impair the performance of the affected REITs."
-    },
-    {
-      "symbol": "LOW",
+      "symbol": "JEF",
       "mentions": 2,
       "headlines": [
-        "Gemmy Industries Launches Grinchmas Décor at Lowe's",
-        "Lowe's Reports November Sales Performance"
+        "Jefferies Maintains Buy Rating and Raises Price Target on Bristol-Myers Squibb",
+        "Jefferies Upgrades L'Oreal to Buy"
       ],
-      "last_at": "2026-11-27T20:01:38Z",
-      "sentiment": 0.0,
-      "price": 236.46,
-      "adv_usd": 813030242.1340942,
-      "chg_5d": 7.9,
-      "chg_20d": 14.1,
-      "rsi": 68.4,
-      "trend": "haussiere",
-      "hv": 0.37854283512565834,
+      "last_at": "2026-11-29T02:02:29Z",
+      "sentiment": 1.0,
+      "price": 40.71,
+      "adv_usd": 93159922.3033905,
+      "chg_5d": -0.4,
+      "chg_20d": -16.4,
+      "rsi": 38.3,
+      "trend": "baissiere",
+      "hv": 0.5539893293451615,
       "niche": false,
-      "score": 4.197,
-      "why": "Lowe's met en avant une campagne décorative saisonnière et publie ses résultats de ventes de novembre, suscitant l'intérêt des investisseurs.",
-      "risk": "Une dépendance aux ventes saisonnières et aux promotions pourrait rendre les résultats volatils d'un trimestre à l'autre.",
-      "why_en": "Lowe's highlights a seasonal décor campaign and releases November sales results, drawing investor interest.",
-      "risk_en": "Reliance on seasonal sales and promotions may cause quarterly result volatility."
+      "score": 4.117,
+      "why": "Jefferies maintient un avis d'achat et relève le cours cible pour Bristol‑Myers Squibb tout en réaffirmant l'achat de L'Oréal, ce qui attire l'attention.",
+      "risk": "Le risque principal est la dépendance aux résultats pharmaceutiques et aux cycles de consommation de produits de beauté.",
+      "why_en": "Jefferies maintains Buy ratings and raises price targets for Bristol‑Myers Squibb and L'Oréal, attracting attention.",
+      "risk_en": "The main risk is reliance on pharmaceutical outcomes and beauty‑product consumption cycles."
     },
     {
       "symbol": "SHEL",
-      "mentions": 4,
+      "mentions": 3,
       "headlines": [
         "Australia Passes Domestic Gas Reservation Legislation",
         "Shell-Backed Raízen Explores Sale of Fuel Distribution Unit",
-        "Shell plc Announces Daily Share Buyback Transactions",
-        "Market Commentary on Australian LNG Export Dynamics"
+        "Shell plc Announces Daily Share Buyback Transactions"
       ],
       "last_at": "2026-11-28T21:01:10Z",
-      "sentiment": 0.5,
+      "sentiment": 0.6666666666666666,
       "price": 95.47,
       "adv_usd": 495329894.0394691,
       "chg_5d": 1.6,
@@ -258,11 +209,11 @@
       "trend": "baissiere",
       "hv": 0.22161049865741364,
       "niche": false,
-      "score": 4.039,
-      "why": "Shell est impliquée dans une législation gazière australienne, explore la vente d'une unité de distribution et annonce un programme de rachat d'actions quotidien, montrant une activité stratégique diversifiée.",
-      "risk": "Les incertitudes réglementaires et la possible cession d'actifs clés pourraient affecter la stabilité des revenus de l'entreprise.",
-      "why_en": "Shell engages in Australian gas legislation, explores selling a fuel distribution unit, and announces daily share buybacks, indicating diversified strategy.",
-      "risk_en": "Regulatory uncertainties and the potential divestiture of key assets could impact the company's revenue stability."
+      "score": 4.093,
+      "why": "Shell est au centre de plusieurs développements : législation gazière australienne, vente potentielle d'une unité de distribution et programme de rachat d'actions.",
+      "risk": "Le risque principal réside dans les incertitudes réglementaires et les pressions sur les marges du secteur énergétique.",
+      "why_en": "Shell is featured in Australian gas legislation, a possible fuel‑distribution unit sale, and a share‑buyback program.",
+      "risk_en": "The main risk lies in regulatory uncertainty and margin pressure in the energy sector."
     },
     {
       "symbol": "BCS",
@@ -283,10 +234,57 @@
       "hv": 0.42245407526176254,
       "niche": false,
       "score": 4.033,
-      "why": "Barclays relève le prix cible d'Ascendis Pharma, tandis que les grandes banques britanniques conservent leur statut G-SIB, et Barclays Capital gère un rachat d'actions d'Airtel Africa, soulignant son rôle actif dans divers secteurs.",
-      "risk": "L'exposition aux marchés pharmaceutiques et aux économies émergentes, ainsi que les exigences de conformité pour les G‑SIB, peuvent augmenter la volatilité.",
-      "why_en": "Barclays raises Ascendis Pharma's price target, UK banks retain G‑SIB status, and Barclays Capital handles an Airtel Africa buyback, highlighting active involvement across sectors.",
-      "risk_en": "Exposure to pharma markets and emerging economies, plus compliance demands for G‑SIBs, may increase volatility."
+      "why": "Barclays augmente le cours cible d'Ascendis Pharma et les banques britanniques conservent leur statut de G-SIB, ce qui retient l'attention.",
+      "risk": "Le risque principal est l'exposition aux régulations bancaires strictes et aux incertitudes du secteur pharmaceutique.",
+      "why_en": "Barclays raises Ascendis Pharma's price target and UK banks retain G‑SIB status, keeping focus.",
+      "risk_en": "The main risk is exposure to strict banking regulations and pharmaceutical sector uncertainty."
+    },
+    {
+      "symbol": "H",
+      "mentions": 3,
+      "headlines": [
+        "Hyatt Asia Pacific Appoints PURPLE as Communications Agency",
+        "Hyatt Announces Hyatt Regency Gold Coast Development",
+        "Alila Kothaifaru Maldives, a Hyatt Resort, Promotes Extended Family Stays"
+      ],
+      "last_at": "2026-11-29T02:01:50Z",
+      "sentiment": 0.0,
+      "price": 187.87,
+      "adv_usd": 127054667.38510132,
+      "chg_5d": 0.8,
+      "chg_20d": 2.0,
+      "rsi": 55.6,
+      "trend": "haussiere",
+      "hv": 0.3204185354944745,
+      "niche": false,
+      "score": 3.933,
+      "why": "Hyatt annonce de nouveaux développements en Asie‑Pacifique et des initiatives de marketing ciblant les séjours familiaux, ce qui attire l'attention.",
+      "risk": "Le risque principal est la dépendance à la reprise du tourisme post‑pandémique et aux coûts de construction.",
+      "why_en": "Hyatt announces Asia‑Pacific developments and family‑stay marketing initiatives, drawing attention.",
+      "risk_en": "The main risk is reliance on post‑pandemic tourism recovery and construction cost exposure."
+    },
+    {
+      "symbol": "UPS",
+      "mentions": 2,
+      "headlines": [
+        "UPS and FedEx Implement $117 Holiday Surcharge on Oversized Packages",
+        "Bernstein Research Maintains 'Outperform' Rating on UPS"
+      ],
+      "last_at": "2026-11-29T02:01:39Z",
+      "sentiment": 0.0,
+      "price": 112.63,
+      "adv_usd": 614973044.1138077,
+      "chg_5d": 3.2,
+      "chg_20d": 6.5,
+      "rsi": 62.4,
+      "trend": "haussiere",
+      "hv": 0.3147273158667795,
+      "niche": false,
+      "score": 3.837,
+      "why": "UPS introduit une surcharge de 117 $ pour les colis surdimensionnés pendant les fêtes et maintient une note 'Outperform', ce qui capte l'intérêt.",
+      "risk": "Le risque principal est la sensibilité aux fluctuations des volumes de colis et aux coûts de carburant.",
+      "why_en": "UPS adds a $117 holiday surcharge for oversized packages and retains an Outperform rating, attracting interest.",
+      "risk_en": "The main risk is sensitivity to parcel‑volume swings and fuel‑cost volatility."
     },
     {
       "symbol": "BEN",
@@ -306,33 +304,10 @@
       "hv": 0.48229598283678504,
       "niche": false,
       "score": 3.737,
-      "why": "Franklin Templeton Canada annonce des distributions spéciales estimées et suspend les SIP/STP à l'étranger, ce qui attire l'attention sur la gestion de ses flux de trésorerie.",
-      "risk": "La suspension des investissements à l'étranger pourrait réduire les flux entrants et affecter la croissance des actifs sous gestion.",
-      "why_en": "Franklin Templeton Canada announces estimated special distributions and suspends overseas SIP/STP, drawing focus to cash‑flow management.",
-      "risk_en": "Suspending overseas investments may curb inflows and hinder AUM growth."
-    },
-    {
-      "symbol": "TGT",
-      "mentions": 2,
-      "headlines": [
-        "Target Announces Cyber Monday Sale and New AI-Powered Shopping Tools",
-        "Target Implements New Pricing Strategy for Holiday Season"
-      ],
-      "last_at": "2026-11-27T14:31:22Z",
-      "sentiment": 0.0,
-      "price": 171.97,
-      "adv_usd": 774210347.0794678,
-      "chg_5d": 2.7,
-      "chg_20d": 14.1,
-      "rsi": 62.6,
-      "trend": "haussiere",
-      "hv": 0.39842725259476514,
-      "niche": false,
-      "score": 3.737,
-      "why": "Target lance des ventes du Cyber Monday et de nouveaux outils d'achat IA, puis ajuste sa stratégie tarifaire pour les fêtes, renforçant son attractivité commerciale.",
-      "risk": "Une dépendance aux promotions saisonnières et aux technologies IA pourrait entraîner des marges plus faibles si les coûts augmentent.",
-      "why_en": "Target unveils Cyber Monday sales, AI‑powered shopping tools, and a new holiday pricing strategy, boosting commercial appeal.",
-      "risk_en": "Reliance on seasonal promotions and AI tech could compress margins if costs rise."
+      "why": "Franklin Templeton annonce des distributions spéciales et suspend les SIP/STP à l'étranger, ce qui attire l'attention des investisseurs.",
+      "risk": "Le risque principal est la possible fuite de capitaux suite aux suspensions d'investissements internationaux.",
+      "why_en": "Franklin Templeton announces special distributions and suspends overseas SIP/STP, drawing attention.",
+      "risk_en": "The main risk is potential capital outflows due to the suspension of international investments."
     },
     {
       "symbol": "CNA",
@@ -352,10 +327,34 @@
       "hv": 0.17000161933427616,
       "niche": true,
       "score": 3.597,
-      "why": "Centrica abandonne la licence de stockage de gaz Rough et signale des centaines d'emplois menacés, ce qui attire l'attention sur ses désinvestissements et ses enjeux sociaux.",
-      "risk": "La perte de la licence et les suppressions d'emplois pourraient affaiblir la position de l'entreprise sur le marché du gaz et nuire à son image.",
-      "why_en": "Centrica relinquishes the Rough gas storage licence and flags hundreds of jobs at risk, highlighting divestment and social concerns.",
-      "risk_en": "Losing the licence and job cuts could weaken its gas market position and damage its reputation."
+      "why": "Centrica renonce à la licence de stockage de gaz Rough et signale des suppressions d'emplois, ce qui retient l'attention.",
+      "risk": "Le risque principal est la perte de capacité de stockage stratégique et les impacts sociaux liés aux suppressions d'emplois.",
+      "why_en": "Centrica relinquishes the Rough gas storage licence and flags job cuts, keeping focus.",
+      "risk_en": "The main risk is loss of strategic storage capacity and social impact from job reductions."
+    },
+    {
+      "symbol": "SRAD",
+      "mentions": 3,
+      "headlines": [
+        "Berenberg Maintains Buy Rating on Stelrad Group",
+        "Berenberg Bank Reaffirms Buy Recommendation for Stelrad Group PLC",
+        "Stelrad Group PLC Board Chair Purchases Shares"
+      ],
+      "last_at": "2026-11-28T09:01:58Z",
+      "sentiment": 0.0,
+      "price": 12.5,
+      "adv_usd": 30793948.915052414,
+      "chg_5d": 4.0,
+      "chg_20d": 2.2,
+      "rsi": 49.8,
+      "trend": "neutre",
+      "hv": 0.658123364208609,
+      "niche": true,
+      "score": 3.573,
+      "why": "Berenberg maintient une recommandation d'achat sur Stelrad Group, renforçant l'intérêt pour le titre.",
+      "risk": "Le risque principal est la dépendance aux cycles du marché de la construction et aux marges des produits d'étanchéité.",
+      "why_en": "Berenberg maintains a Buy recommendation on Stelrad Group, sustaining interest.",
+      "risk_en": "The main risk is reliance on construction market cycles and margin pressure on sealing products."
     }
   ]
 }

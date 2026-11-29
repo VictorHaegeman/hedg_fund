@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:01:01",
+  "updated_at": "2026-11-29T06:01:16",
   "positions": [
     {
       "id": "b31a6cb905",
@@ -51,15 +51,15 @@
       "strategy": "BEAR_CALL_SPREAD",
       "underlying": "META",
       "spot": 630.0,
-      "delta": -31.74,
-      "option_delta": -31.74,
+      "delta": -31.0,
+      "option_delta": -31.0,
       "hedge_shares": 0,
-      "delta_usd": -19993.33,
-      "gamma_usd": 128.4998,
-      "gamma_1pct": 809.54,
-      "vega": 19.68,
-      "theta_day": -22.36,
-      "rho": -8.43
+      "delta_usd": -19530.57,
+      "gamma_usd": 120.425,
+      "gamma_1pct": 758.67,
+      "vega": 18.86,
+      "theta_day": -21.9,
+      "rho": -8.2
     },
     {
       "id": "a4ec02eba3",
@@ -78,11 +78,11 @@
     }
   ],
   "total": {
-    "delta_usd": -373.08,
-    "gamma_usd": 128.5,
-    "gamma_1pct": 809.54,
-    "vega": 19.68,
-    "theta_day": -22.36,
-    "rho": -8.43
+    "delta_usd": 89.68,
+    "gamma_usd": 120.42,
+    "gamma_1pct": 758.67,
+    "vega": 18.86,
+    "theta_day": -21.9,
+    "rho": -8.2
   }
 }
