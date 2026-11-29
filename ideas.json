@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:01:15",
+  "updated_at": "2026-11-29T12:01:10",
   "source": "Benzinga via Alpaca (gratuit)",
   "ideas": [
     {
@@ -20,10 +20,10 @@
       "hv": 0.28009198622392595,
       "niche": false,
       "score": 5.577,
-      "why": "Les notations de S&P Global, dont la surclassement d'Uzbekneftegaz et la révision à la baisse de la perspective française, attirent l'attention.",
-      "risk": "Le risque principal réside dans une possible détérioration du crédit en Europe et dans les marchés émergents.",
-      "why_en": "S&P Global's ratings actions, including the upgrade of Uzbekneftegaz and the negative outlook for France, draw attention.",
-      "risk_en": "The main risk is potential credit deterioration in Europe and emerging markets."
+      "why": "Les upgrades de notation d'Uzbekneftegaz et la révision à la baisse de l'outlook de la France attirent l'attention.",
+      "risk": "Le risque réside dans une possible détérioration du crédit français qui pourrait affecter les revenus de S&P Global.",
+      "why_en": "Upgrades of Uzbekneftegaz and the downgrade of France's outlook draw attention.",
+      "risk_en": "The risk lies in a potential deterioration of French credit which could impact S&P Global's earnings."
     },
     {
       "symbol": "VZ",
@@ -44,10 +44,10 @@
       "hv": 0.14754112583664727,
       "niche": false,
       "score": 5.553,
-      "why": "Verizon annonce des partenariats technologiques (WhatsApp) et des acquisitions potentielles (Fidium), ce qui suscite l'intérêt.",
-      "risk": "Le risque principal est l'incertitude réglementaire liée aux enquêtes de la FCC.",
-      "why_en": "Verizon announces tech partnerships (WhatsApp) and a possible acquisition (Fidium), generating interest.",
-      "risk_en": "The main risk is regulatory uncertainty from FCC investigations."
+      "why": "Le partenariat avec WhatsApp pour les données de voyage et les acquisitions potentielles montrent une expansion stratégique.",
+      "risk": "Les enquêtes de la FCC et les coûts d'acquisition pourraient entraîner des pressions réglementaires et financières.",
+      "why_en": "The partnership with WhatsApp for travel data and potential acquisitions indicate strategic expansion.",
+      "risk_en": "FCC investigations and acquisition costs could bring regulatory and financial pressures."
     },
     {
       "symbol": "BCE",
@@ -67,10 +67,10 @@
       "hv": 0.29123357156256463,
       "niche": false,
       "score": 5.257,
-      "why": "Le versement du dividende préférentiel et le sondage montrant la préférence des Canadiens pour Telus renforcent l'attention sur BCE.",
-      "risk": "Le risque principal provient de la concurrence accrue dans le secteur des télécommunications canadien.",
-      "why_en": "The preferred dividend payout and a poll showing Canadian preference for Telus keep BCE in focus.",
-      "risk_en": "The main risk stems from heightened competition in the Canadian telecom sector."
+      "why": "L'annonce de la date ex-dividende des actions privilégiées et le sondage favorisant Telus suscitent l'intérêt des investisseurs.",
+      "risk": "Une éventuelle pression sur les dividendes ou une concurrence accrue si Telus reste indépendant pourrait affecter la performance.",
+      "why_en": "The ex-dividend date announcement and the poll favoring Telus draw investor interest.",
+      "risk_en": "Potential dividend pressure or increased competition if Telus stays independent could impact performance."
     },
     {
       "symbol": "OR",
@@ -91,33 +91,10 @@
       "hv": 0.6132286358694428,
       "niche": true,
       "score": 4.773,
-      "why": "Les analystes RBC et Jefferies passent L'Oréal en recommandation d'achat avec un objectif de cours relevé, ce qui attire l'attention.",
-      "risk": "Le risque principal est la sensibilité aux fluctuations de la demande de produits de luxe en Europe et aux tensions géopolitiques.",
-      "why_en": "RBC and Jefferies upgrade L'Oréal to Buy with higher price targets, drawing attention.",
-      "risk_en": "The main risk is sensitivity to luxury demand fluctuations in Europe and geopolitical tensions."
-    },
-    {
-      "symbol": "HBAN",
-      "mentions": 2,
-      "headlines": [
-        "Huntington Adjusts Price Target on Sabra Health Care REIT",
-        "Huntington Adjusts Price Target on LTC Properties"
-      ],
-      "last_at": "2026-11-27T12:32:48Z",
-      "sentiment": 1.0,
-      "price": 15.04,
-      "adv_usd": 278454607.46031284,
-      "chg_5d": 2.2,
-      "chg_20d": -5.8,
-      "rsi": 44.1,
-      "trend": "baissiere",
-      "hv": 0.2755282194066896,
-      "niche": false,
-      "score": 4.637,
-      "why": "Huntington ajuste les objectifs de cours pour deux REIT, signalant un changement d'évaluation du secteur immobilier.",
-      "risk": "Le risque principal est la volatilité du marché immobilier commercial et les pressions sur les loyers.",
-      "why_en": "Huntington revises price targets for two REITs, indicating a reassessment of the real‑estate sector.",
-      "risk_en": "The main risk is commercial real‑estate market volatility and rent pressure."
+      "why": "Les upgrades de couverture et de notation par RBC et Jefferies ainsi le lancement marketing de L'Oréal renforcent la visibilité.",
+      "risk": "Une surévaluation possible suite aux recommandations haussières pourrait entraîner une correction de cours.",
+      "why_en": "Coverage upgrades by RBC and Jefferies and L'Oréal's marketing launch boost visibility.",
+      "risk_en": "Potential overvaluation from bullish recommendations could lead to a price correction."
     },
     {
       "symbol": "BLK",
@@ -138,10 +115,10 @@
       "hv": 0.38628587163293104,
       "niche": false,
       "score": 4.313,
-      "why": "BlackRock communique sur la réduction de droits de vote, des participations majeures et une candidature pour un mandat de fonds de pension, ce qui capte l'intérêt.",
-      "risk": "Le risque principal est la possible perte d'influence auprès des entreprises clés et la concurrence pour les mandats de fonds souverains.",
-      "why_en": "BlackRock reports voting‑rights reduction, major holdings disclosures, and a bid for a pension fund mandate, attracting interest.",
-      "risk_en": "The main risk is potential loss of influence over key companies and competition for sovereign‑fund mandates."
+      "why": "Les changements de droits de vote, les nouvelles participations et la candidature pour un mandat de fonds public montrent une activité stratégique.",
+      "risk": "Ces mouvements pourraient être perçus comme une dilution du contrôle ou entraîner des conflits d'intérêts.",
+      "why_en": "Voting rights changes, new holdings, and a bid for a public pension mandate indicate strategic activity.",
+      "risk_en": "These moves could be seen as dilution of control or create conflicts of interest."
     },
     {
       "symbol": "T",
@@ -163,10 +140,10 @@
       "hv": 0.17727254772444384,
       "niche": false,
       "score": 4.219,
-      "why": "Les annonces liées à TELUS (bourse d'études, suppression de frais et préférence pour l'indépendance) retiennent l'attention des investisseurs.",
-      "risk": "Le risque principal est l'incertitude réglementaire et la pression concurrentielle dans le secteur des télécoms canadiens.",
-      "why_en": "TELUS-related news (scholarship, junk‑fee removal, and independence preference) draws investor attention.",
-      "risk_en": "The main risk is regulatory uncertainty and competitive pressure in the Canadian telecom market."
+      "why": "Les initiatives de bourses d'études, les ordonnances de la CRTC et les préférences pour l'indépendance de TELUS attirent l'attention.",
+      "risk": "Les pressions réglementaires sur les frais et les incertitudes liées à la gouvernance pourraient peser sur les marges.",
+      "why_en": "Scholarship initiatives, CRTC orders, and preferences for TELUS independence attract attention.",
+      "risk_en": "Regulatory pressure on fees and governance uncertainties could weigh on margins."
     },
     {
       "symbol": "JEF",
@@ -186,10 +163,10 @@
       "hv": 0.5539893293451615,
       "niche": false,
       "score": 4.117,
-      "why": "Jefferies maintient un avis d'achat et relève le cours cible pour Bristol‑Myers Squibb tout en réaffirmant l'achat de L'Oréal, ce qui attire l'attention.",
-      "risk": "Le risque principal est la dépendance aux résultats pharmaceutiques et aux cycles de consommation de produits de beauté.",
-      "why_en": "Jefferies maintains Buy ratings and raises price targets for Bristol‑Myers Squibb and L'Oréal, attracting attention.",
-      "risk_en": "The main risk is reliance on pharmaceutical outcomes and beauty‑product consumption cycles."
+      "why": "Les maintiens de notation et les hausses de cible de prix pour Bristol-Myers et L'Oréal soulignent la confiance des analystes.",
+      "risk": "Une performance décevante des titres couverts pourrait entraîner une révision à la baisse rapide.",
+      "why_en": "Maintained ratings and price target hikes for Bristol-Myers and L'Oréal highlight analyst confidence.",
+      "risk_en": "Disappointing performance of covered stocks could trigger a swift downgrade."
     },
     {
       "symbol": "SHEL",
@@ -207,13 +184,13 @@
       "chg_20d": -10.6,
       "rsi": 42.9,
       "trend": "baissiere",
-      "hv": 0.22161049865741364,
+      "hv": 0.22161049865741367,
       "niche": false,
       "score": 4.093,
-      "why": "Shell est au centre de plusieurs développements : législation gazière australienne, vente potentielle d'une unité de distribution et programme de rachat d'actions.",
-      "risk": "Le risque principal réside dans les incertitudes réglementaires et les pressions sur les marges du secteur énergétique.",
-      "why_en": "Shell is featured in Australian gas legislation, a possible fuel‑distribution unit sale, and a share‑buyback program.",
-      "risk_en": "The main risk lies in regulatory uncertainty and margin pressure in the energy sector."
+      "why": "Les développements législatifs australiens, la vente potentielle d'une unité de distribution et le programme de rachat d'actions sont majeurs.",
+      "risk": "Les incertitudes réglementaires et la dépendance aux marchés de l'énergie pourraient affecter la rentabilité.",
+      "why_en": "Australian legislative moves, potential sale of a distribution unit, and share buyback program are significant.",
+      "risk_en": "Regulatory uncertainties and energy market dependence could impact profitability."
     },
     {
       "symbol": "BCS",
@@ -234,10 +211,10 @@
       "hv": 0.42245407526176254,
       "niche": false,
       "score": 4.033,
-      "why": "Barclays augmente le cours cible d'Ascendis Pharma et les banques britanniques conservent leur statut de G-SIB, ce qui retient l'attention.",
-      "risk": "Le risque principal est l'exposition aux régulations bancaires strictes et aux incertitudes du secteur pharmaceutique.",
-      "why_en": "Barclays raises Ascendis Pharma's price target and UK banks retain G‑SIB status, keeping focus.",
-      "risk_en": "The main risk is exposure to strict banking regulations and pharmaceutical sector uncertainty."
+      "why": "Les hausses de cible de prix pour Ascendis Pharma et le statut de banque systémiquement importante attirent l'attention.",
+      "risk": "Les engagements de rachat d'actions d'Airtel Africa pourraient ne pas se matérialiser, affectant les perspectives de revenu.",
+      "why_en": "Price target raises for Ascendis Pharma and systemic bank status draw attention.",
+      "risk_en": "Airtel Africa share buyback commitments may not materialize, affecting revenue outlook."
     },
     {
       "symbol": "H",
@@ -255,13 +232,13 @@
       "chg_20d": 2.0,
       "rsi": 55.6,
       "trend": "haussiere",
-      "hv": 0.3204185354944745,
+      "hv": 0.32041853549447447,
       "niche": false,
       "score": 3.933,
-      "why": "Hyatt annonce de nouveaux développements en Asie‑Pacifique et des initiatives de marketing ciblant les séjours familiaux, ce qui attire l'attention.",
-      "risk": "Le risque principal est la dépendance à la reprise du tourisme post‑pandémique et aux coûts de construction.",
-      "why_en": "Hyatt announces Asia‑Pacific developments and family‑stay marketing initiatives, drawing attention.",
-      "risk_en": "The main risk is reliance on post‑pandemic tourism recovery and construction cost exposure."
+      "why": "Les nouvelles agences de communication, le développement d'un nouveau Hyatt Regency et les offres familiales renforcent la visibilité de la marque.",
+      "risk": "Des coûts de construction ou de marketing supérieurs aux prévisions pourraient réduire les marges.",
+      "why_en": "New communications agency, Hyatt Regency development, and family stay offers boost brand visibility.",
+      "risk_en": "Construction or marketing costs exceeding forecasts could compress margins."
     },
     {
       "symbol": "UPS",
@@ -281,10 +258,10 @@
       "hv": 0.3147273158667795,
       "niche": false,
       "score": 3.837,
-      "why": "UPS introduit une surcharge de 117 $ pour les colis surdimensionnés pendant les fêtes et maintient une note 'Outperform', ce qui capte l'intérêt.",
-      "risk": "Le risque principal est la sensibilité aux fluctuations des volumes de colis et aux coûts de carburant.",
-      "why_en": "UPS adds a $117 holiday surcharge for oversized packages and retains an Outperform rating, attracting interest.",
-      "risk_en": "The main risk is sensitivity to parcel‑volume swings and fuel‑cost volatility."
+      "why": "L'implémentation d'une surcharge pour les colis surdimensionnés et le maintien d'une note 'Outperform' soulignent la dynamique tarifaire.",
+      "risk": "Une sensibilité accrue aux coûts de transport pendant les périodes de pointe pourrait freiner la croissance.",
+      "why_en": "Implementation of an oversized package surcharge and an 'Outperform' rating highlight pricing dynamics.",
+      "risk_en": "Heightened sensitivity to transportation costs during peak periods could curb growth."
     },
     {
       "symbol": "BEN",
@@ -304,10 +281,10 @@
       "hv": 0.48229598283678504,
       "niche": false,
       "score": 3.737,
-      "why": "Franklin Templeton annonce des distributions spéciales et suspend les SIP/STP à l'étranger, ce qui attire l'attention des investisseurs.",
-      "risk": "Le risque principal est la possible fuite de capitaux suite aux suspensions d'investissements internationaux.",
-      "why_en": "Franklin Templeton announces special distributions and suspends overseas SIP/STP, drawing attention.",
-      "risk_en": "The main risk is potential capital outflows due to the suspension of international investments."
+      "why": "Les distributions spéciales estimées et la suspension des SIP/STP à l'étranger montrent des ajustements de produit importants.",
+      "risk": "Ces changements pourraient entraîner une sortie de capitaux des investisseurs internationaux.",
+      "why_en": "Estimated special distributions and suspension of overseas SIP/STP indicate major product adjustments.",
+      "risk_en": "These changes could lead to capital outflows from international investors."
     },
     {
       "symbol": "CNA",
@@ -327,10 +304,10 @@
       "hv": 0.17000161933427616,
       "niche": true,
       "score": 3.597,
-      "why": "Centrica renonce à la licence de stockage de gaz Rough et signale des suppressions d'emplois, ce qui retient l'attention.",
-      "risk": "Le risque principal est la perte de capacité de stockage stratégique et les impacts sociaux liés aux suppressions d'emplois.",
-      "why_en": "Centrica relinquishes the Rough gas storage licence and flags job cuts, keeping focus.",
-      "risk_en": "The main risk is loss of strategic storage capacity and social impact from job reductions."
+      "why": "La renonciation de Centrica à la licence de stockage Rough et les risques d'emplois soulignent des enjeux opérationnels.",
+      "risk": "La perte de capacité de stockage de gaz pourrait affecter la position de marché de l'entreprise.",
+      "why_en": "Centrica's relinquishment of the Rough storage licence and job risk highlight operational issues.",
+      "risk_en": "Loss of gas storage capacity could impact the company's market position."
     },
     {
       "symbol": "SRAD",
@@ -351,10 +328,33 @@
       "hv": 0.658123364208609,
       "niche": true,
       "score": 3.573,
-      "why": "Berenberg maintient une recommandation d'achat sur Stelrad Group, renforçant l'intérêt pour le titre.",
-      "risk": "Le risque principal est la dépendance aux cycles du marché de la construction et aux marges des produits d'étanchéité.",
-      "why_en": "Berenberg maintains a Buy recommendation on Stelrad Group, sustaining interest.",
-      "risk_en": "The main risk is reliance on construction market cycles and margin pressure on sealing products."
+      "why": "Le maintien de la recommandation d'achat par Berenberg et l'achat d'actions par le président du conseil renforcent la confiance des investisseurs.",
+      "risk": "Une concentration d'actionnariat ou des attentes élevées pourraient rendre le cours volatile.",
+      "why_en": "Buy recommendation maintenance and board chair's share purchase boost investor confidence.",
+      "risk_en": "Shareholder concentration or high expectations could make the stock volatile."
+    },
+    {
+      "symbol": "RIO",
+      "mentions": 2,
+      "headlines": [
+        "Rio Tinto's Simfer Venture Completes First Iron Ore Shipment from Simandou Project",
+        "LBBW Upgrades Rio Tinto to Buy"
+      ],
+      "last_at": "2026-11-27T14:02:05Z",
+      "sentiment": 0.5,
+      "price": 76.47,
+      "adv_usd": 237786120.56632996,
+      "chg_5d": 2.4,
+      "chg_20d": -8.1,
+      "rsi": 38.2,
+      "trend": "baissiere",
+      "hv": 0.37767111870564596,
+      "niche": false,
+      "score": 3.177,
+      "why": "Le premier envoi de minerai de fer depuis Simandou et l'upgrade à 'Buy' par LBBW soulignent des perspectives positives.",
+      "risk": "Des retards ou des problèmes logistiques dans le projet Simandou pourraient freiner la croissance.",
+      "why_en": "First iron ore shipment from Simandou and LBBW's 'Buy' upgrade highlight positive outlook.",
+      "risk_en": "Delays or logistical issues in the Simandou project could hinder growth."
     }
   ]
 }
