@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:01:12",
+  "updated_at": "2026-11-30T00:01:10",
   "source": "Benzinga via Alpaca (gratuit)",
   "ideas": [
     {
@@ -19,10 +19,32 @@
       "hv": 0.3710654149220771,
       "niche": false,
       "score": 6.386,
-      "why": "Le titre attire l'attention suite à la mise à jour des objectifs de cours par les analystes.",
+      "why": "Le titre signale une mise à jour des objectifs de cours par les analystes, ce qui attire l'attention des investisseurs.",
       "risk": "Le risque principal est que les nouvelles prévisions ne se concrétisent pas et que le cours recule.",
-      "why_en": "The stock draws attention due to analyst price target updates.",
-      "risk_en": "The main risk is that the new forecasts may not materialize, leading to a price decline."
+      "why_en": "The headline reports analyst price target updates, drawing investor interest.",
+      "risk_en": "The main risk is that the revised targets may not be met, leading to a price decline."
+    },
+    {
+      "symbol": "AFG",
+      "mentions": 1,
+      "headlines": [
+        "AF Gruppen Initiates Share Buyback Program"
+      ],
+      "last_at": "2026-11-29T20:02:08Z",
+      "sentiment": 1.0,
+      "price": 161.19,
+      "adv_usd": 79570504.7403717,
+      "chg_5d": 2.8,
+      "chg_20d": 7.6,
+      "rsi": 72.0,
+      "trend": "haussiere",
+      "hv": 0.1485329103539593,
+      "niche": false,
+      "score": 5.946,
+      "why": "Le programme de rachat d'actions annoncé montre la confiance de la direction dans la valorisation de l'entreprise.",
+      "risk": "Le risque réside dans la réduction de liquidités disponibles pour d'autres investissements.",
+      "why_en": "The announced share buyback program signals management confidence in the company's valuation.",
+      "risk_en": "The risk lies in reduced cash available for other investments."
     },
     {
       "symbol": "SPGI",
@@ -42,34 +64,10 @@
       "hv": 0.28009198622392595,
       "niche": false,
       "score": 5.577,
-      "why": "Les deux articles mettent en avant des changements de notation et de perspective qui peuvent influencer la perception du marché.",
-      "risk": "Un revirement de notation ou un outlook négatif pourrait peser sur le cours.",
-      "why_en": "The two articles highlight rating upgrades and a negative outlook revision that can affect market perception.",
-      "risk_en": "A downgrade reversal or a negative outlook could weigh on the share price."
-    },
-    {
-      "symbol": "VZ",
-      "mentions": 3,
-      "headlines": [
-        "Verizon partners with WhatsApp for travel data services",
-        "Verizon Wireless Responds to FCC Interrogatories in Proceeding 26-249",
-        "Verizon in Talks to Acquire Fidium for Approximately $6 Billion"
-      ],
-      "last_at": "2026-11-28T14:01:27Z",
-      "sentiment": 0.3333333333333333,
-      "price": 47.54,
-      "adv_usd": 969882590.2842903,
-      "chg_5d": 3.9,
-      "chg_20d": 8.9,
-      "rsi": 63.4,
-      "trend": "haussiere",
-      "hv": 0.14754112583664727,
-      "niche": false,
-      "score": 5.553,
-      "why": "Les annonces de partenariats, de réponses réglementaires et d'une acquisition potentielle montrent une activité stratégique importante.",
-      "risk": "L'intégration des acquisitions et les enjeux réglementaires pourraient créer des incertitudes.",
-      "why_en": "Announcements of partnerships, regulatory responses, and a potential acquisition indicate significant strategic activity.",
-      "risk_en": "Integration of acquisitions and regulatory challenges could create uncertainties."
+      "why": "Les deux titres portent sur des notations de crédit, l'une en amélioration et l'autre en perspective négative, ce qui influence fortement les marchés obligataires.",
+      "risk": "Le risque est que les perspectives négatives pour la France affectent la perception du risque souverain européen.",
+      "why_en": "Both headlines involve credit ratings—one upgrade and one negative outlook—impacting bond markets.",
+      "risk_en": "The risk is that the negative outlook for France could affect perception of European sovereign risk."
     },
     {
       "symbol": "APO",
@@ -88,33 +86,10 @@
       "hv": 0.535210611905829,
       "niche": false,
       "score": 5.386,
-      "why": "La participation à un consortium pour financer un projet d'arène européenne attire l'attention sur la diversification des activités.",
-      "risk": "Le projet pourrait rencontrer des retards ou des dépassements de coûts, affectant la rentabilité.",
-      "why_en": "Joining a consortium to fund a European arena project draws attention to diversification efforts.",
-      "risk_en": "The project could face delays or cost overruns, impacting profitability."
-    },
-    {
-      "symbol": "BCE",
-      "mentions": 2,
-      "headlines": [
-        "BCE Inc. Preferred Shares Ex-Dividend Date",
-        "Survey Indicates Majority of Canadians Prefer Telus to Remain Independent"
-      ],
-      "last_at": "2026-11-29T02:01:40Z",
-      "sentiment": 0.5,
-      "price": 21.92,
-      "adv_usd": 107176401.7689228,
-      "chg_5d": 2.8,
-      "chg_20d": 9.3,
-      "rsi": 57.0,
-      "trend": "haussiere",
-      "hv": 0.29123357156256463,
-      "niche": false,
-      "score": 5.257,
-      "why": "Les informations sur les dates d'ex-dividende et les préférences des consommateurs canadiens soulignent l'intérêt des investisseurs.",
-      "risk": "Des changements dans la politique de dividendes ou la concurrence télécom pourraient affecter les marges.",
-      "why_en": "Ex‑dividend dates and Canadian consumer preferences highlight investor interest.",
-      "risk_en": "Changes in dividend policy or telecom competition could affect margins."
+      "why": "La participation d'Apollo à un consortium pour financer un projet d'arène européenne montre son implication dans des actifs à forte visibilité.",
+      "risk": "Le risque principal est l'exposition à des coûts de construction et à la performance économique du sport en Europe.",
+      "why_en": "Apollo's involvement in a consortium backing a high‑profile European arena highlights its exposure to marquee assets.",
+      "risk_en": "The main risk is exposure to construction cost overruns and the economic performance of European sports."
     },
     {
       "symbol": "ACIW",
@@ -133,10 +108,10 @@
       "hv": 0.49183637091512455,
       "niche": false,
       "score": 5.066,
-      "why": "Le dirigeant d'ACI Worldwide discute de l'avenir du fintech, un secteur en forte évolution.",
-      "risk": "L'entreprise pourrait être confrontée à une concurrence accrue ou à des évolutions technologiques rapides.",
-      "why_en": "The ACI Worldwide executive discusses the future of fintech, a rapidly evolving sector.",
-      "risk_en": "The company may face heightened competition or fast‑changing technology."
+      "why": "Le dirigeant d'ACI Worldwide discute de l'avenir du fintech, un secteur en forte évolution qui attire les investisseurs.",
+      "risk": "Le risque est que les projets d'innovation ne génèrent pas les revenus attendus.",
+      "why_en": "The ACI Worldwide executive discusses the future of fintech, a rapidly evolving sector that draws investor interest.",
+      "risk_en": "The risk is that innovation projects may not deliver the expected revenues."
     },
     {
       "symbol": "OR",
@@ -156,10 +131,10 @@
       "hv": 0.6132286358694428,
       "niche": true,
       "score": 4.697,
-      "why": "Les initiations de couverture et les upgrades avec des objectifs de cours plus élevés stimulent l'intérêt des analystes.",
-      "risk": "Les attentes élevées pourraient ne pas être atteintes, entraînant une correction du cours.",
-      "why_en": "Coverage initiations and upgrades with higher price targets boost analyst interest.",
-      "risk_en": "High expectations may not be met, leading to a price correction."
+      "why": "Les deux analystes donnent des avis positifs avec des recommandations d'achat, ce qui soutient le cours de l'action.",
+      "risk": "Le risque est que les attentes de croissance ne se matérialisent pas, entraînant une correction du cours.",
+      "why_en": "Both analysts issue positive buy recommendations, supporting the stock price.",
+      "risk_en": "The risk is that growth expectations may not materialize, leading to a price correction."
     },
     {
       "symbol": "JEF",
@@ -179,10 +154,10 @@
       "hv": 0.5539893293451615,
       "niche": false,
       "score": 4.117,
-      "why": "Les maintiens de notation et les upgrades de sociétés tierces montrent une visibilité positive pour le courtier.",
-      "risk": "Une performance décevante des titres recommandés pourrait nuire à la réputation du courtier.",
-      "why_en": "Maintained ratings and upgrades of third‑party stocks indicate positive visibility for the broker.",
-      "risk_en": "Disappointing performance of recommended stocks could damage the broker's reputation."
+      "why": "Jefferies maintient un avis d'achat et augmente les objectifs de cours pour deux grandes sociétés pharmaceutiques et cosmétiques.",
+      "risk": "Le risque est que les performances de ces entreprises déçoivent, ce qui pourrait inverser la tendance haussière.",
+      "why_en": "Jefferies maintains a buy rating and raises price targets for two major pharma and cosmetics companies.",
+      "risk_en": "The risk is that the companies' performance disappoints, potentially reversing the upward trend."
     },
     {
       "symbol": "H",
@@ -200,13 +175,13 @@
       "chg_20d": 2.0,
       "rsi": 55.6,
       "trend": "haussiere",
-      "hv": 0.3204185354944745,
+      "hv": 0.32041853549447447,
       "niche": false,
       "score": 3.933,
-      "why": "Les annonces de nouveaux projets et de partenariats renforcent la visibilité de la marque Hyatt dans la région Asie‑Pacifique.",
-      "risk": "Les projets de développement peuvent être exposés à des retards de construction ou à une demande inférieure aux prévisions.",
-      "why_en": "Announcements of new projects and partnerships boost Hyatt's brand visibility in Asia‑Pacific.",
-      "risk_en": "Development projects may face construction delays or lower‑than‑expected demand."
+      "why": "Les annonces de nouveaux développements et de partenariats marketing renforcent la visibilité de la marque Hyatt.",
+      "risk": "Le risque réside dans les coûts de construction et la capacité à attirer suffisamment de clientèle premium.",
+      "why_en": "Announcements of new developments and marketing partnerships boost Hyatt's brand visibility.",
+      "risk_en": "The risk lies in construction costs and the ability to attract enough premium guests."
     },
     {
       "symbol": "UPS",
@@ -226,34 +201,56 @@
       "hv": 0.3147273158667795,
       "niche": false,
       "score": 3.837,
-      "why": "Le nouveau surcoût pour les colis surdimensionnés et le maintien d'une note 'Outperform' soulignent des dynamiques tarifaires et de confiance des analystes.",
-      "risk": "Les frais supplémentaires pourraient réduire la demande saisonnière, affectant les volumes.",
-      "why_en": "The new surcharge for oversized packages and an 'Outperform' rating highlight pricing dynamics and analyst confidence.",
-      "risk_en": "Additional fees could dampen seasonal demand, affecting volumes."
+      "why": "L'instauration d'une surcharge saisonnière et le maintien d'une note 'Outperform' soulignent la solidité opérationnelle d'UPS.",
+      "risk": "Le risque est que la surcharge décourage les expéditeurs et affecte les volumes pendant les fêtes.",
+      "why_en": "The holiday surcharge and a maintained 'Outperform' rating highlight UPS's operational strength.",
+      "risk_en": "The risk is that the surcharge may deter shippers and affect holiday volumes."
     },
     {
-      "symbol": "T",
-      "mentions": 3,
+      "symbol": "PHG",
+      "mentions": 2,
       "headlines": [
-        "TELUS Foundation for a Better Future Announces $1 Million Scholarship Collaboration",
-        "CRTC Orders TELUS to Remove 'Junk Fees'",
-        "Survey Indicates Public Preference for TELUS Independence"
+        "Philips Announces Novion Modular CT Platform",
+        "Philips Introduces SmartDiagnost Digital Radiography System"
       ],
-      "last_at": "2026-11-27T23:01:37Z",
+      "last_at": "2026-11-29T20:01:52Z",
       "sentiment": 0.0,
-      "price": 23.21,
-      "adv_usd": 947882845.014782,
-      "chg_5d": 6.2,
-      "chg_20d": 10.9,
-      "rsi": 61.4,
-      "trend": "neutre",
-      "hv": 0.17727254772444384,
-      "niche": false,
-      "score": 3.773,
-      "why": "Les initiatives sociales, les ordonnances réglementaires et les préférences des consommateurs montrent une attention portée sur la responsabilité et la stratégie de TELUS.",
-      "risk": "Les exigences réglementaires ou les pressions sur les frais pourraient impacter les marges.",
-      "why_en": "Social initiatives, regulatory orders, and consumer preferences highlight focus on responsibility and TELUS strategy.",
-      "risk_en": "Regulatory demands or fee pressures could impact margins."
+      "price": 30.12,
+      "adv_usd": 48357277.088775635,
+      "chg_5d": 3.0,
+      "chg_20d": 11.1,
+      "rsi": 62.7,
+      "trend": "haussiere",
+      "hv": 0.3867665805846841,
+      "niche": true,
+      "score": 3.797,
+      "why": "Le lancement de nouvelles plateformes d'imagerie médicale montre l'innovation produit de Philips dans le secteur de la santé.",
+      "risk": "Le risque est que l'adoption par les hôpitaux soit plus lente que prévu, impactant les ventes.",
+      "why_en": "The launch of new medical imaging platforms demonstrates Philips' product innovation in healthcare.",
+      "risk_en": "The risk is slower hospital adoption than expected, affecting sales."
+    },
+    {
+      "symbol": "INSP",
+      "mentions": 2,
+      "headlines": [
+        "Inspire Medical Systems Wins Gold and Silver at the 6th Annual Anthem Awards",
+        "Insplorion AB Holds Extraordinary General Meeting and Approves Dividend of Shares in Altera Invest AB"
+      ],
+      "last_at": "2026-11-29T14:02:19Z",
+      "sentiment": 1.0,
+      "price": 55.05,
+      "adv_usd": 41870606.70606613,
+      "chg_5d": -2.2,
+      "chg_20d": -22.7,
+      "rsi": 29.5,
+      "trend": "baissiere",
+      "hv": 0.4821928430176157,
+      "niche": true,
+      "score": 3.757,
+      "why": "Les récompenses et la décision de dividende attirent l'attention sur la performance et la gouvernance d'Inspire Medical Systems.",
+      "risk": "Le risque principal est la dépendance aux résultats cliniques et aux approbations réglementaires.",
+      "why_en": "Awards and a dividend decision draw attention to Inspire Medical Systems' performance and governance.",
+      "risk_en": "The main risk is reliance on clinical outcomes and regulatory approvals."
     },
     {
       "symbol": "BLK",
@@ -273,10 +270,10 @@
       "hv": 0.38628587163293104,
       "niche": false,
       "score": 3.737,
-      "why": "Les réductions de droits de vote et les nouvelles participations majeures indiquent des mouvements stratégiques au sein de BlackRock.",
-      "risk": "Ces changements pourraient être perçus comme un affaiblissement du contrôle ou créer des tensions avec les actionnaires.",
-      "why_en": "Voting rights reductions and major holdings disclosures indicate strategic moves within BlackRock.",
-      "risk_en": "These changes could be seen as weakening control or create tension with shareholders."
+      "why": "Les divulgations de BlackRock concernant ses droits de vote et ses participations majeures montrent son influence sur les grandes entreprises.",
+      "risk": "Le risque est que ces positions exposent BlackRock à des controverses de gouvernance ou à des mouvements de marché défavorables.",
+      "why_en": "BlackRock's disclosures of voting rights and major holdings highlight its influence over large companies.",
+      "risk_en": "The risk is that these positions expose BlackRock to governance controversies or adverse market moves."
     },
     {
       "symbol": "AMCR",
@@ -295,10 +292,10 @@
       "hv": 0.3915548417396273,
       "niche": false,
       "score": 3.386,
-      "why": "Le lancement d'un nouveau gobelet en polypropylène mono-matériau attire l'attention sur l'innovation durable d'Amcor.",
-      "risk": "L'acceptation du marché pour ce nouveau produit pourrait être limitée, affectant les ventes.",
-      "why_en": "The launch of a mono‑material polypropylene yogurt cup draws attention to Amcor's sustainable innovation.",
-      "risk_en": "Market acceptance of the new product could be limited, affecting sales."
+      "why": "Le lancement d'un nouveau gobelet en polypropylène mono-matériau montre l'engagement d'Amcor envers la durabilité.",
+      "risk": "Le risque est que le produit ne rencontre pas l'acceptation du marché ou que les coûts de production restent élevés.",
+      "why_en": "The launch of a mono-material polypropylene yogurt cup shows Amcor's commitment to sustainability.",
+      "risk_en": "The risk is that the product may not gain market acceptance or that production costs remain high."
     },
     {
       "symbol": "ACM",
@@ -317,34 +314,34 @@
       "hv": 0.4696190327250944,
       "niche": false,
       "score": 3.346,
-      "why": "La publication des états financiers du premier trimestre et la nomination d'un nouveau CFO soulignent la transparence financière.",
-      "risk": "Des performances financières inférieures aux attentes pourraient entraîner une pression sur le cours.",
-      "why_en": "Q1 financial statements release and new CFO appointment highlight financial transparency.",
-      "risk_en": "Financial performance below expectations could put pressure on the share price."
+      "why": "La publication des résultats financiers du premier trimestre et la nomination d'un nouveau CFO signalent une transparence et un renforcement de la direction.",
+      "risk": "Le risque est que les résultats ne répondent pas aux attentes des investisseurs, affectant le cours.",
+      "why_en": "Q1 financial results and a new CFO appointment signal transparency and leadership strengthening.",
+      "risk_en": "The risk is that results may fall short of investor expectations, affecting the share price."
     },
     {
-      "symbol": "INSP",
+      "symbol": "AIR",
       "mentions": 3,
       "headlines": [
-        "Inspire Medical Systems Wins Gold and Silver at the 6th Annual Anthem Awards",
-        "Insplorion AB Holds Extraordinary General Meeting and Approves Dividend of Shares in Altera Invest AB",
-        "Inspire Medical Systems Files SEC Documents Regarding European Patient Access and Nyxoah Patent Litigation"
+        "Air New Zealand to Introduce Free Starlink Wi-Fi on Domestic Jets",
+        "Air New Zealand Restores Nonstop Christchurch–Tokyo Narita Flights",
+        "Air New Zealand Tightens Cabin Baggage Enforcement"
       ],
-      "last_at": "2026-11-29T14:02:19Z",
-      "sentiment": 0.6666666666666666,
-      "price": 55.05,
-      "adv_usd": 41870606.70606613,
-      "chg_5d": -2.2,
-      "chg_20d": -22.7,
-      "rsi": 29.5,
-      "trend": "baissiere",
-      "hv": 0.4821928430176157,
+      "last_at": "2026-11-29T20:02:06Z",
+      "sentiment": 0.0,
+      "price": 107.93,
+      "adv_usd": 40797899.234313965,
+      "chg_5d": 2.8,
+      "chg_20d": 3.3,
+      "rsi": 52.0,
+      "trend": "neutre",
+      "hv": 0.5376196002170006,
       "niche": true,
       "score": 3.333,
-      "why": "Les récompenses, les décisions de dividende et les litiges de brevets montrent une activité variée mais potentiellement conflictuelle.",
-      "risk": "Les litiges de brevets et les résultats financiers négatifs pourraient peser sur la valorisation.",
-      "why_en": "Awards, dividend decisions, and patent litigation indicate varied but potentially contentious activity.",
-      "risk_en": "Patent litigation and negative financial results could weigh on valuation."
+      "why": "Les initiatives de Wi‑Fi gratuit, la reprise de vols long‑courriers et le renforcement des règles de bagages montrent l'effort d'Air New Zealand pour améliorer l'expérience client.",
+      "risk": "Le risque est que les coûts associés à ces services et à la reprise de routes ne soient pas compensés par une hausse de la demande.",
+      "why_en": "Free Wi‑Fi, resumed long‑haul flights, and stricter baggage rules demonstrate Air New Zealand's push to enhance customer experience.",
+      "risk_en": "The risk is that the costs of these services and route resumptions may not be offset by increased demand."
     }
   ]
 }
