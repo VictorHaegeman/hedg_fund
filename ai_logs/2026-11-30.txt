@@ -10,3 +10,15 @@ Exécuté : 2026-11-30T14:32:11 | équité 92,965.26 $ (-0.41 % jour) | bourse U
   IA : SHORT_STOCK NVDA | confiance 0.72 | NVDA montre une forte tendance baissière avec un RSI très bas et une volatilité extrême, ce qui justifie une position courte prudente.
   Trade refusé : Ordre non rempli, annule
   Idées presse : 15 idées rafraîchies
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-11-30T15:00:00 | équité 92,377.25 $ (-1.04 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +19,278 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : EVR, LMT, FLS, SHEL, PG, MTX*, CNR*, HPQ  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, AVGO, ADBE, COST, NVDA, TSLA, SHOP, GS, EVR, ORCL, COIN, LMT, IWM, ETH/USD, DOT/USD, DOGE/USD, AVAX/USD, AAVE/USD
+  Vente de prime possible : COIN (IV/HV 1.16, BEAR_CALL_SPREAD)
+  Notes IA : NVDA BEAR_PUT_SPREAD 0.68 · COIN BEAR_CALL_SPREAD 0.66 · ORCL BEAR_PUT_SPREAD 0.65
+  IA : BEAR_PUT_SPREAD NVDA | confiance 0.68 | NVDA montre une forte tendance baissiere avec un RSI très bas et une volatilité exceptionnelle, ce qui justifie un spread baissier limité au risque connu.
+  Trade refusé : Ordre options non rempli au prix juste (milieu de fourchette), annulé
+  Idées presse : à jour (il y a 0.5 h, 15 idées)
