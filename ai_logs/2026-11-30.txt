@@ -75,3 +75,14 @@ Exécuté : 2026-11-30T17:00:01 | équité 92,290.53 $ (-1.13 % jour) | bourse U
   IA : BUY_STOCK TSLA | confiance 0.78 | TSLA montre une forte tendance haussière, un RSI modéré et une volatilité implicite très basse (IV/HV 0.63), ce qui rend l'achat direct attractif malgré la volatilité élevée du cours.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 2.5 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-11-30T17:30:01 | équité 92,245.60 $ (-1.18 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,119 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : EVR, LMT, FLS, SHEL, PG, MTX*, CNR*, HPQ  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, ADBE, AVGO, DIS, COST, TSLA, SHOP, GS, EVR, MTX, ORCL, NKE, IWM, ETH/USD, DOT/USD, DOGE/USD, AVAX/USD, SOL/USD
+  Notes IA : TSLA BUY_STOCK 0.82 · DIS BUY_STOCK 0.71 · ORCL BEAR_PUT_SPREAD 0.66
+  IA : BUY_STOCK TSLA | confiance 0.82 | TSLA montre une forte dynamique haussière, un RSI modéré et des options bon marché, ce qui justifie un achat direct avec un risque limité.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 3.0 h, 15 idées)
