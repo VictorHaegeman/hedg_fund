@@ -323,7 +323,7 @@
   {
     "id": "eb6d71c04c",
     "opened_at": "2026-11-20T14:33:47",
-    "status": "OPEN",
+    "status": "CLOSED",
     "kind": "options",
     "strategy": "BEAR_CALL_SPREAD",
     "underlying": "META",
@@ -380,7 +380,7 @@
     "confidence": 0.71,
     "reasoning": "META présente une tendance baissière claire, un IV/HV de 1.27 indiquant des options chères, et aucun résultat d'entreprise prévu dans les 45 prochains jours, ce qui rend le BEAR_CALL_SPREAD approprié.",
     "reasoning_en": "META shows a clear downtrend, an IV/HV of 1.27 indicating expensive options, and no earnings within the next 45 days, making a BEAR_CALL_SPREAD suitable.",
-    "pnl": null,
+    "pnl": -2340.0,
     "attr": {
       "delta": -2054.08,
       "gamma": -221.43,
@@ -395,7 +395,9 @@
       "gamma": 0.2093472745715147,
       "theta_day": -33.889957323516356,
       "vega_pt": 23.532678290859693
-    }
+    },
+    "closed_at": "2026-11-30T14:32:53",
+    "close_reason": "Stop-loss"
   },
   {
     "id": "05448a4562",

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-30T12:01:00",
+  "updated_at": "2026-11-30T14:32:53",
   "positions": [
     {
       "id": "b31a6cb905",
       "strategy": "BUY_STOCK",
       "underlying": "MCD",
-      "spot": 282.73,
+      "spot": 280.63,
       "delta": 34.0,
       "option_delta": null,
       "hedge_shares": 0,
-      "delta_usd": 9612.82,
+      "delta_usd": 9541.42,
       "gamma_usd": 0.0,
       "gamma_1pct": 0.0,
       "vega": 0.0,
@@ -35,11 +35,11 @@
       "id": "bdadeb4c34",
       "strategy": "BUY_STOCK",
       "underlying": "BDX",
-      "spot": 219.48,
+      "spot": 219.26,
       "delta": 22.0,
       "option_delta": null,
       "hedge_shares": 0,
-      "delta_usd": 4828.56,
+      "delta_usd": 4823.83,
       "gamma_usd": 0.0,
       "gamma_1pct": 0.0,
       "vega": 0.0,
@@ -47,29 +47,14 @@
       "rho": 0.0
     },
     {
-      "id": "eb6d71c04c",
-      "strategy": "BEAR_CALL_SPREAD",
-      "underlying": "META",
-      "spot": 630.0,
-      "delta": -35.87,
-      "option_delta": -35.87,
-      "hedge_shares": 0,
-      "delta_usd": -22598.33,
-      "gamma_usd": 131.8877,
-      "gamma_1pct": 830.89,
-      "vega": 23.53,
-      "theta_day": -33.89,
-      "rho": -9.36
-    },
-    {
       "id": "a4ec02eba3",
       "strategy": "BUY_STOCK",
       "underlying": "WMT",
-      "spot": 133.13,
+      "spot": 131.33,
       "delta": 27.0,
       "option_delta": null,
       "hedge_shares": 0,
-      "delta_usd": 3594.51,
+      "delta_usd": 3545.91,
       "gamma_usd": 0.0,
       "gamma_1pct": 0.0,
       "vega": 0.0,
@@ -78,11 +63,11 @@
     }
   ],
   "total": {
-    "delta_usd": -2978.08,
-    "gamma_usd": 131.89,
-    "gamma_1pct": 830.89,
-    "vega": 23.53,
-    "theta_day": -33.89,
-    "rho": -9.36
+    "delta_usd": 19495.52,
+    "gamma_usd": 0.0,
+    "gamma_1pct": 0.0,
+    "vega": 0.0,
+    "theta_day": 0.0,
+    "rho": 0.0
   }
 }
