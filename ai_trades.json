@@ -500,5 +500,28 @@
     "stop_order_id": "7936b250-0eb4-4431-a0b1-2936eeaf8341",
     "stop_price": 127.84,
     "stop_note": "vrai stop Alpaca à 127.84"
+  },
+  {
+    "id": "d9f886242f",
+    "opened_at": "2026-11-30T16:30:18",
+    "status": "OPEN",
+    "kind": "short",
+    "strategy": "SHORT_STOCK",
+    "underlying": "NVDA",
+    "position_symbol": "NVDA",
+    "cost": 2096.5,
+    "entry_price": 149.754286,
+    "qty": 14.0,
+    "sl_pct": 0.1303,
+    "tp_pct": 0.1954,
+    "source": null,
+    "niche": false,
+    "confidence": 0.78,
+    "reasoning": "NVDA montre une forte tendance baissière avec un RSI très bas et une volatilité extrême, ce qui justifie un short stock prudent.",
+    "reasoning_en": "NVDA displays a strong downtrend with a very low RSI and extreme volatility, justifying a cautious short stock position.",
+    "pnl": null,
+    "stop_order_id": "70d4ee80-e27c-48ea-82b0-b9add2523900",
+    "stop_price": 169.27,
+    "stop_note": "vrai stop Alpaca à 169.27"
   }
 ]

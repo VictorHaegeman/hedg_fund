@@ -42,3 +42,14 @@ Exécuté : 2026-11-30T16:00:00 | équité 92,344.25 $ (-1.08 % jour) | bourse U
   Notes IA : DIS BUY_STOCK 0.58 · TSLA BUY_STOCK 0.55 · NVDA BEAR_PUT_SPREAD 0.6
   IA : HOLD | confiance None | Aucun des candidats n'atteint le seuil de 0.65 requis pour ouvrir une position prudente.
   Idées presse : à jour (il y a 1.5 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-11-30T16:30:00 | équité 92,320.91 $ (-1.10 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +19,266 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : EVR, LMT, FLS, SHEL, PG, MTX*, CNR*, HPQ  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, AVGO, ADBE, DIS, COST, NVDA, TSLA, SHOP, EVR, MTX, ORCL, NKE, IWM, ETH/USD, DOT/USD, AVAX/USD, UNI/USD, AAVE/USD
+  Notes IA : NVDA SHORT_STOCK 0.78 · TSLA BUY_STOCK 0.71 · DIS BUY_STOCK 0.66
+  IA : SHORT_STOCK NVDA | confiance 0.78 | NVDA montre une forte tendance baissière avec un RSI très bas et une volatilité extrême, ce qui justifie un short stock prudent.
+  OUVERT SHORT_STOCK NVDA | coût 2,096 $
+  Idées presse : à jour (il y a 2.0 h, 15 idées)
