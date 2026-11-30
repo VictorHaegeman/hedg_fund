@@ -97,3 +97,14 @@ Exécuté : 2026-11-30T18:00:14 | équité 92,571.11 $ (-0.83 % jour) | bourse U
   IA : BULL_CALL_SPREAD TSLA | confiance 0.78 | TSLA montre une forte tendance haussière, un RSI modéré et une volatilité implicite très basse (IV/HV 0.63), ce qui rend un bull call spread attractif avec un risque limité.
   Trade refusé : Nombre max de positions atteint
   Idées presse : 15 idées rafraîchies
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-11-30T18:30:01 | équité 92,517.36 $ (-0.89 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,216 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : SNY, SPGI, ROP, EVR, LMT, NDAQ, LNG, TXN  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, ADBE, AVGO, SNY, DIS, COST, TSLA, SHOP, GS, SPGI, EVR, LMT, IWM, ETH/USD, DOT/USD, DOGE/USD, AVAX/USD, SOL/USD
+  Notes IA : DIS BUY_STOCK 0.78 · SNY BUY_STOCK 0.7 · AVGO BULL_CALL_SPREAD 0.66
+  IA : BUY_STOCK DIS | confiance 0.78 | DIS montre une tendance haussière claire, une volatilité implicite très basse (IV/HV 0.78) et un RSI élevé qui confirme le momentum, ce qui en fait le meilleur candidat pour un achat direct.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 0.5 h, 15 idées)
