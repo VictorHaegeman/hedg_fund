@@ -164,3 +164,14 @@ Exécuté : 2026-11-30T20:55:00 | équité 92,548.04 $ (-0.86 % jour) | bourse U
   IA : BULL_PUT_SPREAD ROP | confiance 0.68 | ROP montre une tendance haussière claire, un IV/HV de 1.1 indique une prime chère, ce qui rend la vente d'un put spread appropriée et le risque est limité.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 2.9 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-11-30T21:01:14 | équité 92,256.60 $ (-1.17 % jour) | bourse US FERMÉE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,124 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : ROP, SPGI, EL, NDAQ, APPN, EVR, LNG, CMCSA  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : ETH/USD, DOT/USD, DOGE/USD, AVAX/USD, XRP/USD
+  Notes IA : ETH/USD BUY_CRYPTO 0.71 · DOT/USD BUY_CRYPTO 0.66 · AVAX/USD BUY_CRYPTO 0.64
+  IA : BUY_CRYPTO ETH/USD | confiance 0.71 | ETH montre un RSI très bas et une peur extrême du marché, ce qui suggère une survente importante ; malgré la forte volatilité, le potentiel de rebond justifie un trade prudent avec un petit stop loss.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : 15 idées rafraîchies
