@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:01:14",
+  "updated_at": "2026-11-30T22:27:17",
   "positions": [
     {
       "id": "b31a6cb905",
@@ -65,11 +65,11 @@
       "id": "d9f886242f",
       "strategy": "SHORT_STOCK",
       "underlying": "NVDA",
-      "spot": 152.39,
+      "spot": 151.55,
       "delta": -14.0,
       "option_delta": null,
       "hedge_shares": 0,
-      "delta_usd": -2133.46,
+      "delta_usd": -2121.7,
       "gamma_usd": 0.0,
       "gamma_1pct": 0.0,
       "vega": 0.0,
@@ -78,7 +78,7 @@
     }
   ],
   "total": {
-    "delta_usd": 17124.18,
+    "delta_usd": 17135.94,
     "gamma_usd": 0.0,
     "gamma_1pct": 0.0,
     "vega": 0.0,
