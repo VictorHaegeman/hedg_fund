@@ -129,3 +129,14 @@ Exécuté : 2026-12-01T19:30:00 | équité 91,704.57 $ (-0.69 % jour) | bourse U
   Notes IA : PLTR LONG_STRADDLE 0.66 · AVGO BULL_CALL_SPREAD 0.64 · META BUY_STOCK 0.62
   IA : HOLD | confiance 0.0 | Aucun des candidats n'atteint le seuil de 0.65 requis pour ouvrir une position prudente.
   Idées presse : à jour (il y a 1.5 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T20:00:01 | équité 91,613.24 $ (-0.79 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +16,999 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : VST, BLK, RLJ*, PAG, MSM, ABT, WGO*, SHEL  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, DIS, AVGO, ADBE, PYPL, META, PLTR, GS, MA, COST, VST, MSM, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, AAVE/USD
+  Notes IA : MA BUY_STOCK 0.8 · PLTR BUY_STOCK 0.72 · DIS BULL_CALL_SPREAD 0.68
+  IA : BUY_STOCK MA | confiance 0.8 | MA montre une tendance haussière claire, un RSI modéré et une volatilité implicite basse, ce qui rend un achat direct plus efficace que des spreads d'options.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 2.0 h, 15 idées)
