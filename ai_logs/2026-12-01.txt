@@ -8,3 +8,14 @@ Exécuté : 2026-12-01T14:32:12 | équité 92,053.04 $ (-0.31 % jour) | bourse U
   Notes IA : DIS BULL_CALL_SPREAD 0.66 · CRM BEAR_PUT_SPREAD 0.64 · TSLA LONG_CALL_BUTTERFLY 0.6
   IA : HOLD | confiance 0.0 | Aucune position ne dépasse le seuil de 0.65, donc il est prudent de rester en attente.
   Idées presse : 15 idées rafraîchies
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T14:58:41 | équité 92,073.34 $ (-0.29 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +16,819 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : ABNB, ACM, NGG, RLJ*, TTE, WGO*, AI*, BN  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : DIS, CRM, AI, AVGO, ADBE, COST, PYPL, ACM, BN, TSLA, NFLX, PLTR, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, XRP/USD
+  Notes IA : DIS BUY_STOCK 0.82 · PLTR BUY_STOCK 0.71 · TSLA BUY_STOCK 0.68
+  IA : BUY_STOCK DIS | confiance 0.82 | DIS montre une forte hausse récente, un RSI élevé mais encore sous le seuil de surachat, et une volatilité modérée qui laisse de la marge pour une progression supplémentaire, avec des options bon marché (IV/HV 0.77) qui renforcent la conviction d'achat direct.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 0.4 h, 15 idées)
