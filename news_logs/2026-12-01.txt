@@ -1,0 +1,45 @@
+==============================================================================
+MODULE 13 — POULS DE MARCHÉ : ACTUALITÉ + CONTEXTE GÉOPOLITIQUE
+==============================================================================
+
+— Jauge de risque géopolitique (basée marché) —
+  VIX (indice de la peur) : 20.8 (79e percentile sur 2 ans)
+  Or sur 1 mois : -0.066 | Pétrole sur 1 mois : -0.186
+  NIVEAU : PRUDENCE — tension supérieure à la normale : tailles réduites conseillées
+  → Nouvelles entrées : autorisées
+
+— Sentiment d'actualité par actif (scraping RSS, contexte seulement) —
+  SPY    : positif  (score +0.20, 15 titres)
+           ex: « Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance i »
+  QQQ    : neutre   (score +0.13, 15 titres)
+           ex: « QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Ove »
+  GLD    : négatif  (score -0.27, 15 titres)
+           ex: « Gold's Brutal Three-Month Slide Faces Major Turning Point »
+  TLT    : neutre   (score +0.00, 15 titres)
+           ex: « The Fed Enters Its Blackout Period This Weekend With a December Rate H »
+  XLK    : neutre   (score -0.07, 15 titres)
+           ex: « State Street Tech Select SPDR (XLK) Adds Apple and Nvidia on Nov. 24 »
+  XLF    : neutre   (score -0.07, 15 titres)
+           ex: « What State Street Financial Sel Sector SPDR (XLF) Bought: Berkshire Le »
+  XLE    : neutre   (score +0.00, 15 titres)
+           ex: « Sector Update: Energy Stocks Rise Monday Afternoon »
+  XLV    : négatif  (score -0.20, 15 titres)
+           ex: « Do Wall Street Analysts Like STERIS Stock? »
+  XLY    : neutre   (score +0.13, 15 titres)
+           ex: « Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shoppi »
+  XLP    : neutre   (score +0.00, 15 titres)
+           ex: « Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URB »
+  XLI    : neutre   (score +0.00, 15 titres)
+           ex: « Is Wall Street Bullish or Bearish on Huntington Ingalls Stock? »
+  XLU    : positif  (score +0.20, 15 titres)
+           ex: « State Street Utilities SPDR (XLU) Sells $32.8 Million of NextEra on No »
+  XLB    : neutre   (score +0.00, 15 titres)
+           ex: « What State Street Materials Select Sector SPDR (XLB) Sold: Linde Leads »
+  BTC-USD: neutre   (score +0.00, 15 titres)
+           ex: « Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sale »
+
+Total mentions géopolitiques dans les titres : 0
+
+Lecture : le sentiment d'actualité est un CONTEXTE bruité (à ne pas suivre
+aveuglément). Le filtre qui agit réellement sur le trading est la jauge de
+risque basée marché ci-dessus, pas l'interprétation des titres.
