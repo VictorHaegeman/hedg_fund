@@ -151,3 +151,14 @@ Exécuté : 2026-12-01T20:29:09 | équité 91,608.56 $ (-0.79 % jour) | bourse U
   IA : BULL_CALL_SPREAD DIS | confiance 0.82 | DIS montre une forte tendance haussière (+9.3% sur 5 jours) avec un RSI très élevé, et ses options sont bon marché (IV/HV 0.78). Un bull call spread limite le risque tout en profitant de la hausse attendue avant les résultats dans 8 jours.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 2.5 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T20:55:01 | équité 91,634.92 $ (-0.76 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,048 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : VST, BLK, RLJ*, PAG, MSM, ABT, WGO*, SHEL  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, DIS, AVGO, ADBE, COST, NFLX, SHOP, PYPL, META, PLTR, MA, VST, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, AAVE/USD
+  Notes IA : DIS BULL_CALL_SPREAD 0.66 · PYPL BULL_CALL_SPREAD 0.66 · MA BULL_CALL_SPREAD 0.66
+  IA : BULL_CALL_SPREAD DIS | confiance 0.66 | DIS montre une tendance haussière claire, des options bon marché (IV/HV <1.0) et un RSI élevé qui indique un momentum positif, ce qui rend un bull call spread approprié avec risque limité.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 2.9 h, 15 idées)
