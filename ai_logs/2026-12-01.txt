@@ -119,3 +119,13 @@ Exécuté : 2026-12-01T19:00:01 | équité 91,749.20 $ (-0.64 % jour) | bourse U
   IA : BULL_CALL_SPREAD MA | confiance 0.7 | MA montre une tendance haussière claire, un RSI favorable et des options bon marché (IV/HV < 1), ce qui rend le BULL_CALL_SPREAD approprié avec risque limité.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 1.0 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T19:30:00 | équité 91,704.57 $ (-0.69 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,014 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : VST, BLK, RLJ*, PAG, MSM, ABT, WGO*, SHEL  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, DIS, AVGO, ADBE, SHOP, PYPL, META, PLTR, GS, MA, COST, VST, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, AAVE/USD
+  Notes IA : PLTR LONG_STRADDLE 0.66 · AVGO BULL_CALL_SPREAD 0.64 · META BUY_STOCK 0.62
+  IA : HOLD | confiance 0.0 | Aucun des candidats n'atteint le seuil de 0.65 requis pour ouvrir une position prudente.
+  Idées presse : à jour (il y a 1.5 h, 15 idées)
