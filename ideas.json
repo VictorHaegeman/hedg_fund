@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:01:16",
+  "updated_at": "2026-12-01T09:01:11",
   "source": "Benzinga via Alpaca (gratuit)",
   "ideas": [
     {
@@ -20,10 +20,10 @@
       "hv": 0.28733224535106644,
       "niche": false,
       "score": 7.177,
-      "why": "L'approbation d'Ocrevus SC par Health Canada et la réintégration de Roper Technologies par Citi renforcent la visibilité du groupe.",
-      "risk": "Une dépendance aux décisions réglementaires et aux classements d'analystes peut créer de la volatilité.",
-      "why_en": "Health Canada approval of Ocrevus SC and Citi reinstating Roper Technologies boost the company's visibility.",
-      "risk_en": "Reliance on regulatory decisions and analyst rankings may cause volatility."
+      "why": "L'approbation d'Ocrevus SC par Health Canada et la réintégration de Roper Technologies par Citi renforcent la visibilité de l'entreprise.",
+      "risk": "Le risque réside dans la dépendance aux décisions réglementaires et aux avis des analystes qui peuvent changer.",
+      "why_en": "Health Canada's approval of Ocrevus SC and Citi reinstating Roper Technologies boost the company's visibility.",
+      "risk_en": "The risk lies in reliance on regulatory decisions and analyst opinions that may shift."
     },
     {
       "symbol": "SPGI",
@@ -45,10 +45,10 @@
       "hv": 0.2762629410806393,
       "niche": false,
       "score": 6.719,
-      "why": "Les révisions du GICS, la stabilisation du rating hongrois et la surclassement d'Almalyk montrent un positionnement stratégique solide.",
-      "risk": "Des changements de notation ou de structure sectorielle peuvent impacter les flux de revenus.",
-      "why_en": "GICS revisions, stable Hungarian rating, and Almalyk upgrade highlight a solid strategic positioning.",
-      "risk_en": "Rating changes or sector structure adjustments could affect revenue streams."
+      "why": "Les révisions du GICS, la stabilisation du rating hongrois et la surclassement d'Almalyk montrent une reconnaissance sectorielle et géographique accrue.",
+      "risk": "Un changement défavorable des perspectives macroéconomiques ou des notations pourrait affecter la performance.",
+      "why_en": "GICS revisions, Hungary's rating stabilization, and Almalyk's upgrade indicate broader sector and geographic recognition.",
+      "risk_en": "Adverse macroeconomic shifts or rating downgrades could impact performance."
     },
     {
       "symbol": "NDAQ",
@@ -70,34 +70,10 @@
       "hv": 0.25665157852951476,
       "niche": false,
       "score": 5.969,
-      "why": "La présence de la direction de Nasdaq à des conférences et le retour en conformité d'Arrive AI augmentent l'intérêt des investisseurs.",
-      "risk": "La dépendance à l'activité de listings et aux performances des entreprises listées expose à des fluctuations de volume.",
+      "why": "La présence de dirigeants Nasdaq à des conférences et le retour à la conformité d'Arrive AI augmentent l'intérêt des investisseurs.",
+      "risk": "Des retards ou des problèmes de conformité supplémentaires pourraient nuire à la confiance du marché.",
       "why_en": "Nasdaq executives speaking at conferences and Arrive AI regaining compliance raise investor interest.",
-      "risk_en": "Reliance on listing activity and listed company performance exposes the exchange to volume swings."
-    },
-    {
-      "symbol": "EL",
-      "mentions": 3,
-      "headlines": [
-        "The Estee Lauder Companies Inc. Trades Ex-Dividend",
-        "Estee Lauder Companies Insider Sells Shares Worth $549,050",
-        "EssilorLuxottica Seeks Independent Board Seat at Nikon for 2027"
-      ],
-      "last_at": "2026-11-30T19:02:16Z",
-      "sentiment": 0.3333333333333333,
-      "price": 114.94,
-      "adv_usd": 414088981.5136337,
-      "chg_5d": 15.9,
-      "chg_20d": 5.6,
-      "rsi": 63.2,
-      "trend": "haussiere",
-      "hv": 0.4752106013450974,
-      "niche": false,
-      "score": 5.773,
-      "why": "Le détachement du dividende, les ventes d'initiés et la prise de participation d'EssilorLuxottica chez Nikon indiquent des mouvements stratégiques majeurs.",
-      "risk": "Les ventes d'initiés et la perte de dividende peuvent signaler un sentiment négatif du marché.",
-      "why_en": "Ex-dividend, insider sales, and EssilorLuxottica seeking a board seat at Nikon signal major strategic moves.",
-      "risk_en": "Insider sales and dividend loss may indicate negative market sentiment."
+      "risk_en": "Further compliance delays or issues could erode market confidence."
     },
     {
       "symbol": "APPN",
@@ -117,33 +93,33 @@
       "hv": 0.5196188887807779,
       "niche": false,
       "score": 5.697,
-      "why": "La conférence gouvernementale d'Appian et son amélioration dans le classement de Citi renforcent la visibilité du logiciel d'entreprise.",
-      "risk": "Le secteur logiciel reste sensible aux cycles de dépenses informatiques des entreprises publiques.",
-      "why_en": "Appian's government conference and rise in Citi's software favorites boost enterprise software visibility.",
-      "risk_en": "The software sector remains sensitive to corporate IT spending cycles."
+      "why": "L'organisation d'une conférence gouvernementale et le déplacement d'Appian dans le classement de Citi soulignent son positionnement stratégique.",
+      "risk": "La concurrence accrue dans le secteur du logiciel d'entreprise pourrait limiter la croissance.",
+      "why_en": "Hosting a government conference and moving up in Citi's software favorites highlight strategic positioning.",
+      "risk_en": "Intensifying competition in enterprise software could curb growth."
     },
     {
-      "symbol": "EVR",
+      "symbol": "EL",
       "mentions": 2,
       "headlines": [
-        "Evolve Royalties Ltd. Reports Q3 2026 Financial Results and Portfolio Updates",
-        "UBS Upgrades Evercore to Buy from Neutral"
+        "The Estee Lauder Companies Inc. Trades Ex-Dividend",
+        "Estee Lauder Companies Insider Sells Shares Worth $549,050"
       ],
-      "last_at": "2026-11-30T14:03:55Z",
+      "last_at": "2026-11-30T19:02:16Z",
       "sentiment": 0.5,
-      "price": 296.25,
-      "adv_usd": 119909932.94281006,
-      "chg_5d": 9.3,
-      "chg_20d": 2.3,
-      "rsi": 57.5,
+      "price": 114.94,
+      "adv_usd": 414088981.5136337,
+      "chg_5d": 15.9,
+      "chg_20d": 5.6,
+      "rsi": 63.2,
       "trend": "haussiere",
-      "hv": 0.4889564238045595,
+      "hv": 0.4752106013450974,
       "niche": false,
       "score": 5.697,
-      "why": "Les résultats financiers du troisième trimestre et la surclassement d'Evercore par UBS soulignent une dynamique positive.",
-      "risk": "Les performances de royalties sont exposées aux fluctuations des revenus des actifs sous-jacents.",
-      "why_en": "Q3 results and UBS upgrade of Evercore highlight positive momentum.",
-      "risk_en": "Royalty performance is exposed to fluctuations in underlying asset revenues."
+      "why": "Le détachement du dividende et la vente d'actions par un insider attirent l'attention sur la liquidité et la confiance des dirigeants.",
+      "risk": "Ces mouvements peuvent être perçus comme un signal de faiblesse de la part de l'entreprise.",
+      "why_en": "Ex-dividend trading and insider selling draw focus to liquidity and management confidence.",
+      "risk_en": "These actions may be interpreted as a sign of weakness from the company."
     },
     {
       "symbol": "LNG",
@@ -163,21 +139,66 @@
       "hv": 0.42965874841248497,
       "niche": false,
       "score": 5.697,
-      "why": "La décision d'investissement finale de Cheniere et l'extension des accords LNG avec Enel renforcent la perspective de croissance du gaz naturel liquéfié.",
-      "risk": "Les projets d'expansion LNG sont sensibles aux prix du gaz et aux autorisations environnementales.",
-      "why_en": "Cheniere's final investment decision and LNG agreement extensions with Enel bolster growth outlook.",
-      "risk_en": "LNG expansion projects are sensitive to gas prices and environmental approvals."
+      "why": "La décision d'investissement finale sur le projet SPL et l'extension des accords LNG avec Enel renforcent les perspectives de croissance de Cheniere.",
+      "risk": "Les projets d'infrastructure LNG sont exposés aux fluctuations des prix du gaz et aux risques réglementaires.",
+      "why_en": "Final investment decision on the SPL project and expanded LNG agreements with Enel boost Cheniere's growth outlook.",
+      "risk_en": "LNG infrastructure projects are vulnerable to gas price volatility and regulatory risks."
+    },
+    {
+      "symbol": "TRN",
+      "mentions": 2,
+      "headlines": [
+        "Trinity Industries, Inc. CFO to Present at 2026 Goldman Sachs Industrials & Materials Conference",
+        "Trinity Industries, Inc. Declares Dividend"
+      ],
+      "last_at": "2026-11-30T23:02:01Z",
+      "sentiment": 0.5,
+      "price": 30.73,
+      "adv_usd": 23288290.34070015,
+      "chg_5d": 8.5,
+      "chg_20d": 4.3,
+      "rsi": 61.8,
+      "trend": "haussiere",
+      "hv": 0.4323760901557166,
+      "niche": true,
+      "score": 5.697,
+      "why": "La présentation du CFO à une conférence industrielle et la déclaration de dividende soulignent la transparence et le rendement pour les actionnaires.",
+      "risk": "Une dépendance aux cycles cycliques de l'industrie lourde peut affecter la stabilité des revenus.",
+      "why_en": "The CFO's presentation at an industrial conference and dividend declaration highlight transparency and shareholder return.",
+      "risk_en": "Reliance on cyclical heavy‑industry trends may affect revenue stability."
+    },
+    {
+      "symbol": "YUM",
+      "mentions": 2,
+      "headlines": [
+        "Pizza Hut Receives 2026 APR Recycling Leadership Award",
+        "KFC Announces Partnership with Dune: Part Three and Launch of '12th Spice'"
+      ],
+      "last_at": "2026-11-30T23:01:30Z",
+      "sentiment": 0.5,
+      "price": 164.62,
+      "adv_usd": 372219810.08750916,
+      "chg_5d": 2.9,
+      "chg_20d": 6.4,
+      "rsi": 63.3,
+      "trend": "haussiere",
+      "hv": 0.27193763349721206,
+      "niche": false,
+      "score": 5.277,
+      "why": "Le prix du recyclage attribué à Pizza Hut et le partenariat de KFC avec une franchise populaire renforcent l'image de marque et l'innovation produit.",
+      "risk": "Le succès de ces initiatives dépend de l'acceptation du marché et des coûts associés.",
+      "why_en": "Pizza Hut's recycling award and KFC's partnership with a popular franchise boost brand image and product innovation.",
+      "risk_en": "The success of these initiatives depends on market acceptance and associated costs."
     },
     {
       "symbol": "CMCSA",
-      "mentions": 3,
+      "mentions": 2,
       "headlines": [
         "Comcast Begins Broadband Expansion in Connecticut",
-        "Comcast Participates in Broadband and AI Policy Event",
-        "Comcast Accelerates Network Virtualization and AI Technologies with DriveNets"
+        "Comcast Participates in Broadband and AI Policy Event"
       ],
       "last_at": "2026-11-30T16:01:51Z",
-      "sentiment": 0.3333333333333333,
+      "sentiment": 0.5,
       "price": 25.6,
       "adv_usd": 690713854.1364288,
       "chg_5d": 2.8,
@@ -186,11 +207,11 @@
       "trend": "haussiere",
       "hv": 0.27998517616625557,
       "niche": false,
-      "score": 5.333,
-      "why": "L'expansion du haut débit, la participation à des événements IA et la virtualisation du réseau montrent un engagement technologique fort.",
-      "risk": "Les investissements massifs en infrastructure peuvent peser sur la rentabilité à court terme.",
-      "why_en": "Broadband expansion, AI event participation, and network virtualization demonstrate strong tech commitment.",
-      "risk_en": "Heavy infrastructure spending may pressure short‑term profitability."
+      "score": 5.257,
+      "why": "L'expansion du haut débit dans le Connecticut et la participation à un événement sur la politique IA montrent l'engagement de Comcast dans la croissance réseau et la régulation technologique.",
+      "risk": "Des retards d'infrastructure ou des changements réglementaires en matière d'IA pourraient freiner les projets.",
+      "why_en": "Broadband expansion in Connecticut and participation in an AI policy event demonstrate Comcast's network growth and tech regulation focus.",
+      "risk_en": "Infrastructure delays or AI regulatory changes could hinder projects."
     },
     {
       "symbol": "CQP",
@@ -210,33 +231,32 @@
       "hv": 0.47856660314001304,
       "niche": true,
       "score": 5.157,
-      "why": "Le financement de 3,25 milliards de dollars et l'approbation finale du projet Sabine Pass indiquent une avancée majeure pour le partenaire de Cheniere.",
-      "risk": "Le niveau d'endettement élevé et les risques de construction peuvent affecter la marge du projet.",
-      "why_en": "$3.25 billion term loan and final approval of Sabine Pass signal a major step for Cheniere's partner.",
-      "risk_en": "High leverage and construction risks may impact project margins."
+      "why": "Le financement de 3,25 milliards de dollars et l'approbation finale du projet SPL indiquent un fort soutien financier à l'expansion de Cheniere Energy Partners.",
+      "risk": "Le fort endettement lié au prêt expose l'entreprise à des pressions de refinancement si les flux de trésorerie diminuent.",
+      "why_en": "The $3.25 billion term loan and final approval of the SPL project signal strong financial backing for Cheniere Energy Partners' expansion.",
+      "risk_en": "High leverage from the loan exposes the company to refinancing pressure if cash flows weaken."
     },
     {
-      "symbol": "MTX",
-      "mentions": 2,
+      "symbol": "ABT",
+      "mentions": 1,
       "headlines": [
-        "Minerals Technologies Inc. to Acquire Clariant's Adsorbents Business for $957 Million",
-        "MTU Aero Engines Announces Capital Markets Day Targets and Dividend Policy"
+        "Abbott Laboratories Lowers Fiscal 2026 Sales-Growth Forecast"
       ],
-      "last_at": "2026-11-30T14:01:46Z",
+      "last_at": "2026-11-30T16:01:41Z",
       "sentiment": 1.0,
-      "price": 60.3,
-      "adv_usd": 12245353.439674377,
-      "chg_5d": 4.0,
-      "chg_20d": -3.7,
-      "rsi": 44.5,
-      "trend": "baissiere",
-      "hv": 0.3263726088224453,
-      "niche": true,
-      "score": 4.997,
-      "why": "L'acquisition du business d'adsorbants de Clariant et les annonces de MTU sur les dividendes montrent une diversification stratégique.",
-      "risk": "L'intégration d'une acquisition importante peut entraîner des coûts imprévus et des retards.",
-      "why_en": "Acquisition of Clariant's adsorbents business and MTU's dividend announcements indicate strategic diversification.",
-      "risk_en": "Integrating a large acquisition may bring unexpected costs and delays."
+      "price": 106.23,
+      "adv_usd": 870748278.570404,
+      "chg_5d": 3.1,
+      "chg_20d": 0.0,
+      "rsi": 50.9,
+      "trend": "neutre",
+      "hv": 0.33586699663941955,
+      "niche": false,
+      "score": 5.006,
+      "why": "L'ajustement à la baisse des prévisions de croissance des ventes pour 2026 montre une réévaluation prudente de la demande.",
+      "risk": "Cette révision pourrait refléter des défis sous-jacents dans le pipeline de produits ou la concurrence accrue.",
+      "why_en": "Lowering the fiscal 2026 sales‑growth forecast reflects a cautious reassessment of demand.",
+      "risk_en": "The revision may signal underlying product pipeline challenges or heightened competition."
     },
     {
       "symbol": "BRX",
@@ -256,106 +276,80 @@
       "hv": 0.1802764055394001,
       "niche": false,
       "score": 4.817,
-      "why": "Les résultats du quatrième trimestre et l'approbation judiciaire de l'acquisition de Slate Grocery renforcent la position de Brixmor dans l'immobilier commercial.",
-      "risk": "Les acquisitions peuvent entraîner des synergies incertaines et des charges d'intégration.",
-      "why_en": "Q4 earnings and court approval of Slate Grocery acquisition strengthen Brixmor's commercial real estate position.",
-      "risk_en": "Acquisitions may bring uncertain synergies and integration costs."
+      "why": "L'annonce des dates de résultats et l'approbation judiciaire de l'acquisition de Slate Grocery REIT soulignent la progression stratégique de Brixmor.",
+      "risk": "L'intégration post‑acquisition et les incertitudes juridiques résiduelles peuvent affecter la performance à court terme.",
+      "why_en": "Earnings release dates and court approval of the Slate Grocery REIT acquisition highlight Brixmor's strategic progress.",
+      "risk_en": "Post‑acquisition integration and residual legal uncertainties could impact short‑term performance."
     },
     {
-      "symbol": "GILD",
+      "symbol": "MAR",
       "mentions": 3,
       "headlines": [
-        "Hetero Begins Shipping Generic Lenacapavir to Africa",
-        "Gilead Sciences CEO Participates in National AIDS Memorial Gala",
-        "Gilead Sciences Hong Kong Supports Breast Cancer Awareness Exhibition"
+        "JW Marriott Opens New Hotel in Johor Bahru, Malaysia",
+        "UBS Adjusts Marriott International Price Target to $434",
+        "Marriott International Announces Strategic Agreement with SAMHI Hotels to Debut Outdoor Collection in South Asia"
       ],
-      "last_at": "2026-11-30T21:31:54Z",
+      "last_at": "2026-12-01T03:01:58Z",
       "sentiment": 0.0,
-      "price": 175.06,
-      "adv_usd": 1118291417.0101929,
-      "chg_5d": 5.2,
-      "chg_20d": 2.6,
-      "rsi": 62.1,
+      "price": 420.95,
+      "adv_usd": 685850148.1719971,
+      "chg_5d": 3.5,
+      "chg_20d": 5.6,
+      "rsi": 60.1,
       "trend": "haussiere",
-      "hv": 0.31175635354032094,
+      "hv": 0.2563489079686162,
       "niche": false,
-      "score": 4.773,
-      "why": "Le lancement du générique Lenacapavir en Afrique et la participation du CEO à un gala AIDS soulignent l'engagement de Gilead en santé mondiale.",
-      "risk": "La concurrence sur les produits génériques et les pressions réglementaires peuvent limiter les marges.",
-      "why_en": "Launch of generic Lenacapavir in Africa and CEO's AIDS gala participation highlight Gilead's global health focus.",
-      "risk_en": "Generic competition and regulatory pressures may constrain margins."
+      "score": 4.473,
+      "why": "L'ouverture d'un nouvel hôtel au Malaysia, le nouveau target price d'UBS et le partenariat en Asie du Sud renforcent la présence mondiale de Marriott.",
+      "risk": "L'expansion rapide expose l'entreprise aux risques de surcapacité et aux variations de la demande touristique.",
+      "why_en": "A new hotel in Malaysia, UBS's updated price target, and a South Asia partnership boost Marriott's global footprint.",
+      "risk_en": "Rapid expansion exposes the company to overcapacity risk and fluctuating tourism demand."
     },
     {
-      "symbol": "ULTA",
-      "mentions": 3,
+      "symbol": "APP",
+      "mentions": 2,
       "headlines": [
-        "Piper Sandler Adjusts Price Target on Ulta Beauty",
-        "AROMATICA Launches Scalp and Hair Care Products in Ulta Beauty Stores",
-        "JPMorgan Adjusts Price Target on Ulta Beauty to $727 From $631"
+        "AppLovin to Participate in UBS Global Technology & AI Conference",
+        "Wedbush Names AppLovin a Top Media and Entertainment Stock for 2027"
       ],
-      "last_at": "2026-11-30T19:03:28Z",
+      "last_at": "2026-11-30T21:33:12Z",
       "sentiment": 0.0,
-      "price": 649.79,
-      "adv_usd": 285342567.1496582,
-      "chg_5d": 5.5,
-      "chg_20d": 1.5,
-      "rsi": 57.6,
+      "price": 408.9,
+      "adv_usd": 2276438681.560669,
+      "chg_5d": 17.4,
+      "chg_20d": 78.9,
+      "rsi": 64.6,
       "trend": "haussiere",
-      "hv": 0.29103469269399,
+      "hv": 1.183367823079531,
       "niche": false,
-      "score": 4.773,
-      "why": "Les ajustements de prix cible par Piper Sandler et JPMorgan ainsi le lancement de nouvelles gammes de soins capillaires augmentent l'intérêt pour Ulta Beauty.",
-      "risk": "La dépendance aux tendances de consommation et aux marges promotionnelles peut affecter la rentabilité.",
-      "why_en": "Price target adjustments by Piper Sandler and JPMorgan and new hair‑care launches boost interest in Ulta Beauty.",
-      "risk_en": "Reliance on consumer trends and promotional margins may affect profitability."
+      "score": 4.197,
+      "why": "La participation à une conférence technologique d'UBS et la désignation comme action top média/entertainment pour 2027 augmentent la visibilité d'AppLovin.",
+      "risk": "Le secteur des médias numériques reste volatile et dépend fortement des dépenses publicitaires.",
+      "why_en": "Participation in UBS's tech & AI conference and being named a top media/entertainment stock for 2027 raise AppLovin's visibility.",
+      "risk_en": "The digital media sector is volatile and heavily dependent on advertising spend."
     },
     {
-      "symbol": "RJF",
-      "mentions": 3,
+      "symbol": "BN",
+      "mentions": 2,
       "headlines": [
-        "Raymond James Hosts 2026 TMT and Consumer Conference",
-        "Raymond James Adjusts Price Target on Expand Energy",
-        "Raymond James Adjusts Price Target on APA Corporation"
+        "Danone Joins Consortium to Support Egyptian Agriculture",
+        "Brookfield Infrastructure Renews Normal Course Issuer Bids"
       ],
-      "last_at": "2026-11-30T23:01:43Z",
-      "sentiment": 0.3333333333333333,
-      "price": 163.45,
-      "adv_usd": 187533836.71875,
-      "chg_5d": 4.9,
-      "chg_20d": 4.0,
-      "rsi": 52.3,
-      "trend": "neutre",
-      "hv": 0.304684109340125,
-      "niche": false,
-      "score": 4.753,
-      "why": "Les conférences TMT/Consumer et les révisions de prix cible montrent l'activité de recherche active de Raymond James.",
-      "risk": "Les prévisions neutres indiquent une incertitude sur la direction du cours à moyen terme.",
-      "why_en": "TMT/Consumer conference and price target revisions reflect active research activity at Raymond James.",
-      "risk_en": "Neutral outlook signals uncertainty about medium‑term price direction."
-    },
-    {
-      "symbol": "SPG",
-      "mentions": 3,
-      "headlines": [
-        "BC Partners Holdings Limited Reduces Stake in Springer Nature",
-        "BNP Paribas Adjusts Price Target on Simon Property Group",
-        "Springer Nature AG & Co. KGaA: CFO Patric Somlo Reports Share Acquisition"
-      ],
-      "last_at": "2026-11-30T17:01:58Z",
+      "last_at": "2026-12-01T08:31:24Z",
       "sentiment": 0.0,
-      "price": 233.24,
-      "adv_usd": 334208773.84407043,
-      "chg_5d": 4.0,
-      "chg_20d": 7.1,
-      "rsi": 63.2,
+      "price": 41.76,
+      "adv_usd": 180385544.8658371,
+      "chg_5d": 10.6,
+      "chg_20d": 6.3,
+      "rsi": 59.9,
       "trend": "haussiere",
-      "hv": 0.20345140401735828,
+      "hv": 0.4303990943022043,
       "niche": false,
-      "score": 4.573,
-      "why": "La réduction de participation de BC Partners et les ajustements de prix cible de BNP Paribas indiquent un repositionnement du portefeuille immobilier.",
-      "risk": "Les changements de détention et les incertitudes du secteur immobilier commercial peuvent créer de la volatilité.",
-      "why_en": "BC Partners stake reduction and BNP Paribas price target adjustments signal a real‑estate portfolio repositioning.",
-      "risk_en": "Ownership changes and commercial real‑estate uncertainties may cause volatility."
+      "score": 4.197,
+      "why": "L'engagement de Danone dans l'agriculture égyptienne et le renouvellement des offres de Brookfield Infrastructure montrent une diversification des activités.",
+      "risk": "Ces initiatives peuvent être affectées par des risques géopolitiques et des changements de politique énergétique.",
+      "why_en": "Danone's involvement in Egyptian agriculture and Brookfield Infrastructure's bid renewal indicate activity diversification.",
+      "risk_en": "These initiatives may be impacted by geopolitical risks and shifting energy policies."
     }
   ]
 }
