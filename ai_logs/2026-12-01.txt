@@ -42,3 +42,14 @@ Exécuté : 2026-12-01T15:30:00 | équité 91,813.10 $ (-0.57 % jour) | bourse U
   IA : BUY_STOCK TSLA | confiance 0.8 | TSLA montre une tendance haussière claire, un RSI modéré et une volatilité implicite très basse, ce qui en fait le meilleur candidat pour un achat d'action.
   OUVERT BUY_STOCK TSLA | coût 3,770 $
   Idées presse : à jour (il y a 1.0 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T16:00:01 | équité 91,983.78 $ (-0.38 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,073 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : ABNB, ACM, NGG, RLJ*, TTE, WGO*, AI*, BN  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, DIS, AI, AVGO, ACM, ADBE, COST, PYPL, BN, NFLX, PLTR, SHOP, IWM, UNI/USD, ETH/USD, SOL/USD, DOGE/USD, AAVE/USD
+  Notes IA : PLTR BULL_CALL_SPREAD 0.7 · DIS BUY_STOCK 0.66 · CRM BEAR_PUT_SPREAD 0.65
+  IA : BULL_CALL_SPREAD PLTR | confiance 0.7 | PLTR montre une forte hausse récente, un RSI neutre et des options bon marché (IV/HV 0.65), ce qui rend un bull call spread attractif avec risque limité.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 1.5 h, 15 idées)
