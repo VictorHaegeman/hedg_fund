@@ -86,3 +86,14 @@ Exécuté : 2026-12-01T17:30:01 | équité 91,924.73 $ (-0.45 % jour) | bourse U
   IA : BUY_STOCK DIS | confiance 0.7 | DIS montre une forte dynamique haussière sur 5 jours, un RSI élevé qui confirme le momentum et des options très bon marché (IV/HV <1), ce qui rend l'achat direct de l'action le plus approprié.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 3.0 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T18:00:18 | équité 91,807.26 $ (-0.58 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,041 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : VST, BLK, RLJ*, PAG, MSM, ABT, WGO*, SHEL  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : DIS, CRM, AVGO, NFLX, ADBE, PYPL, PLTR, MA, COST, VST, MSM, MSFT, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, AAVE/USD
+  Notes IA : DIS BULL_CALL_SPREAD 0.8 · MA BULL_CALL_SPREAD 0.72 · PLTR BUY_STOCK 0.68
+  IA : BULL_CALL_SPREAD DIS | confiance 0.8 | DIS montre une tendance haussière forte, un RSI très élevé et des options bon marché (IV/HV <1), ce qui rend le BULL_CALL_SPREAD approprié avec risque limité.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : 15 idées rafraîchies
