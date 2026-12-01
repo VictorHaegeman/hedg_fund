@@ -75,3 +75,14 @@ Exécuté : 2026-12-01T17:00:00 | équité 91,917.05 $ (-0.46 % jour) | bourse U
   IA : BUY_STOCK BN | confiance 0.8 | BN montre une forte hausse de 8,1% sur 5 jours, une tendance haussière claire, et un IV/HV de 0,63 indiquant des options bon marché, ce qui renforce la conviction d'achat malgré un RSI légèrement élevé et une volatilité modérée.
   Trade refusé : Nombre max de positions atteint
   Idées presse : à jour (il y a 2.5 h, 15 idées)
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-01T17:30:01 | équité 91,924.73 $ (-0.45 % jour) | bourse US OUVERTE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,112 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : ABNB, ACM, NGG, RLJ*, TTE, WGO*, AI*, BN  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : CRM, DIS, ACM, AI, AVGO, NFLX, ADBE, PYPL, ABNB, BN, PLTR, GS, IWM, DOGE/USD, UNI/USD, ETH/USD, SOL/USD, AAVE/USD
+  Notes IA : DIS BUY_STOCK 0.7 · PLTR BUY_STOCK 0.65 · AVGO BUY_STOCK 0.65
+  IA : BUY_STOCK DIS | confiance 0.7 | DIS montre une forte dynamique haussière sur 5 jours, un RSI élevé qui confirme le momentum et des options très bon marché (IV/HV <1), ce qui rend l'achat direct de l'action le plus approprié.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : à jour (il y a 3.0 h, 15 idées)
