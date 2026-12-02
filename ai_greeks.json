@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:01:20",
+  "updated_at": "2026-12-02T00:01:00",
   "positions": [
     {
       "id": "b31a6cb905",
@@ -65,11 +65,11 @@
       "id": "7582403217",
       "strategy": "BUY_STOCK",
       "underlying": "TSLA",
-      "spot": 424.86,
+      "spot": 423.3,
       "delta": 9.0,
       "option_delta": null,
       "hedge_shares": 0,
-      "delta_usd": 3823.74,
+      "delta_usd": 3809.7,
       "gamma_usd": 0.0,
       "gamma_1pct": 0.0,
       "vega": 0.0,
@@ -78,7 +78,7 @@
     }
   ],
   "total": {
-    "delta_usd": 17052.22,
+    "delta_usd": 17038.18,
     "gamma_usd": 0.0,
     "gamma_1pct": 0.0,
     "vega": 0.0,
