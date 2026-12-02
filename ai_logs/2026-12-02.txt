@@ -1,0 +1,11 @@
+==============================================================================
+MODULE 14 — POCHE IA (Alpaca paper · LLM Groq) — EXPÉRIMENTAL
+Exécuté : 2026-12-02T01:59:51 | équité 91,561.83 $ (-0.84 % jour) | bourse US FERMÉE | compte partagé avec le fonds (univers disjoints)
+==============================================================================
+  Grecques du portefeuille : Δ +17,038 $ | Γ +0.00 (Δ$ +0 pour 1 %) | ν +0 $/pt | Θ +0 $/j | ρ +0 $/pt
+  Idées presse ajoutées : LNG, BLK, DG, HUM, KD, SCHW, JKHY, DEO  (* = niche, taille ÷ 2)
+  Candidats envoyés à l'IA : ETH/USD, LTC/USD, LINK/USD, AAVE/USD, XRP/USD
+  Notes IA : AAVE/USD BUY_CRYPTO 0.66 · ETH/USD HOLD 0.45 · XRP/USD HOLD 0.48
+  IA : BUY_CRYPTO AAVE/USD | confiance 0.66 | AAVE montre une hausse de 3% sur 5 jours malgré une tendance baissière globale, le RSI très bas suggère un sous‑achat et la forte volatilité offre un potentiel de rebond, justifiant un achat limité.
+  Trade refusé : Nombre max de positions atteint
+  Idées presse : 15 idées rafraîchies
