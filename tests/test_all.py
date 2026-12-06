@@ -459,6 +459,21 @@ def test_screener_fetch_never_raises():
     assert isinstance(res, list)
 
 
+def test_screener_lib_absente_et_requirements(monkeypatch):
+    """Le paquet `tradingview-screener` a disparu de PyPI (déc. 2026) : son absence
+    dans requirements.txt cassait TOUS les workflows au `pip install`. Sans la lib,
+    le screener doit renvoyer [] (le cycle live retombe sur l'univers fixe)."""
+    import sys
+    from pathlib import Path
+    from quantlab import screener as sc
+    monkeypatch.setitem(sys.modules, "tradingview_screener", None)  # import impossible
+    assert sc._fetch(market="america", limit=2, min_mcap=1e9, min_volume=1e5,
+                     crypto=False) == []
+    assert sc.candidates() == []
+    req = (Path(__file__).resolve().parent.parent / "requirements.txt").read_text()
+    assert "tradingview-screener" not in req
+
+
 def test_live_uses_screener(tmp_path):
     """Avec un screener fourni, l'univers du cycle se restreint à ses candidats."""
     from quantlab import live as lv
