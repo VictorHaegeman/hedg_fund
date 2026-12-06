@@ -40,6 +40,13 @@ fonds : **11,7 %/an, pire baisse −27,6 %, bat le S&P sur 4 des 13 départs**.
 | 2026-11-05 | Poche presse automatique (acheter les bonnes nouvelles, shorter les mauvaises) | 2 ans, 487 k articles : −0,39 pt et −0,46 pt vs S&P à 5 j après frais, aucune variante robuste ; les +2,5 pts des 10 premiers jours = chance | `research/press_backtest.md` |
 | 2026-11-04 | Dette française en direct (OAT) | Impossible chez Alpaca (seulement T-bills US et obligations d'entreprises US via Broker API) ; IGOV possible mais les ETF obligataires ont fait baisser le rendement | conversation du 4/11 |
 
+## 2026-12-06 — Panne des workflows (revue)
+
+- Du 2 au 6 décembre, tous les cycles (fonds + poche IA) ont échoué au `pip install` :
+  `tradingview-screener` n'existe plus sur PyPI. Correctif : dépendance retirée de
+  `requirements.txt`. Conséquence : plus d'actions screenées en live tant qu'une autre
+  source n'est pas validée (le fonds retombe sur l'univers fixe ETF + BTC).
+
 ## En attente d'une décision de Victor
 
 - Monter le socle SPY à 40 % (11,9 %/an, 8/13, pire baisse −31 %).
