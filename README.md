@@ -77,6 +77,9 @@ satisfaisants.
 Par défaut le cycle live trade un univers figé (4 ETF socle + 9 ETF sectoriels +
 BTC). Le module `screener.py` permet de générer un **univers de candidats liquides
 en direct** via le screener TradingView (lib `tradingview-screener`, sans clé API).
+> ⚠️ Décembre 2026 : la lib `tradingview-screener` a été retirée de PyPI. Elle n'est plus
+> dans `requirements.txt` ; sans elle le screener renvoie une liste vide et le fonds
+> trade l'univers fixe (ETF + BTC), positions ouvertes toujours suivies.
 
 ```powershell
 python -m quantlab screen                       # liste les candidats actuels (inspection)
