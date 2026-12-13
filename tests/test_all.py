@@ -1665,3 +1665,44 @@ def test_ai_exit_waits_for_stop_cancel_and_never_loses_stop():
     out = ai.manage_positions(c, trades, True, sleep=nosleep)
     assert trades[0]["status"] == "OPEN" and trades[0]["stop_order_id"]
     assert c.orders[-1]["stop_price"] in ("269.65", "269.66") and any("reposé" in l for l in out)
+
+
+def test_live_catches_stop_hit_during_missed_cycles(tmp_path):
+    """Crons sautés : un stop touché sur une bougie intermédiaire s'exécute à cette
+    date et à ce prix (comme le vrai ordre stop Alpaca), même si le cours est
+    remonté au-dessus du stop le jour de la reprise."""
+    from quantlab import broker as bk
+    from quantlab import live as lv
+    df = synthetic_ohlcv("AAA", years=3, seed=1).copy()
+    d = df.index
+    stop = float(df["Low"].iloc[-6:].min()) * 0.9
+    df.loc[d[-3], "Open"] = stop * 0.99          # gap sous le stop
+    df.loc[d[-3], "Low"] = stop * 0.97
+    path = str(tmp_path / "account.json")
+    acc = bk.load_account(path, capital=10_000)
+    bk.buy(acc, "AAA", price=float(df["Close"].iloc[-6]), stop=stop, target=None,
+           strategy="trend", date=str(d[-6].date()), risk_pct=1.0)
+    acc.equity_curve.append([str(d[-5].date()), 10_000.0])   # dernier cycle traité
+    bk.save_account(acc, path)
+    loader = lambda sym, years=2, fresh=False, **k: (df, "yahoo")
+    lv.run_cycle(["AAA"], capital=10_000, state_path=path, loader=loader)
+    acc2 = bk.load_account(path)
+    assert "AAA" not in acc2.positions
+    t = acc2.history[-1]
+    assert t["reason"] == "stop"
+    assert abs(t["exit"] - stop * 0.99) < 1e-6
+    assert t["exit_date"] == str(d[-3].date())
+
+
+def test_first_missed_hit_ignores_bars_before_last_cycle():
+    from quantlab import live as lv
+    df = synthetic_ohlcv("AAA", years=1, seed=2).copy()
+    d = df.index
+    pos = {"stop": float(df["Low"].min()) * 0.5, "target": None,
+           "entry_date": str(d[-10].date())}
+    df.loc[d[-8], "Low"] = pos["stop"] * 0.9      # AVANT le dernier cycle → ignoré
+    assert lv._first_missed_hit(df, pos, str(d[-5].date())) is None
+    df.loc[d[-2], "Low"] = pos["stop"] * 0.9      # après → détecté
+    bar, date = lv._first_missed_hit(df, pos, str(d[-5].date()))
+    assert date == str(d[-2].date())
+    assert lv._first_missed_hit(df, pos, None) is not None  # repli sur entry_date
