@@ -55,6 +55,28 @@ def dedupe_same_issuer(data: dict, candidates: list[str], keep: set[str] | None 
     return out
 
 
+def _last_processed_date(account: Account) -> str | None:
+    """Date (ISO) de la dernière bougie traitée = dernier point de la courbe d'équité."""
+    return str(account.equity_curve[-1][0]) if account.equity_curve else None
+
+
+def _first_missed_hit(df: pd.DataFrame, pos: dict, since: str | None):
+    """Première bougie STRICTEMENT après max(dernier cycle, entrée) et AVANT la
+    dernière bougie, où le stop ou le target a été touché. Renvoie (bar, date)
+    ou None (la dernière bougie est traitée normalement par l'appelant)."""
+    starts = [d for d in (since, pos.get("entry_date")) if d]
+    if not starts or len(df) < 2:
+        return None
+    start = pd.Timestamp(max(starts))
+    idx = df.index.tz_localize(None) if getattr(df.index, "tz", None) else df.index
+    missed = df.iloc[:-1][idx[:-1].normalize() > start]
+    for ts, row in missed.iterrows():
+        if float(row["Low"]) <= pos["stop"] or (
+                pos.get("target") and float(row["High"]) >= pos["target"]):
+            return row, str(ts.date())
+    return None
+
+
 def run_cycle(symbols: list[str] = DEFAULT_UNIVERSE, capital: float = 10_000.0,
               risk_pct: float = 1.0, state_path: str = DEFAULT_STATE,
               loader=load, max_positions: int = 3, screener=None,
@@ -140,6 +162,12 @@ def run_cycle(symbols: list[str] = DEFAULT_UNIVERSE, capital: float = 10_000.0,
         sigs = strat.generate_signals(df)
         exit_sig = bool(sigs["exit"].iloc[-1])
 
+        # Cycles manqués (crons sautés, panne) : un stop/target touché sur une
+        # bougie intermédiaire s'exécute à CETTE date et à CE prix, comme le vrai
+        # ordre stop chez Alpaca — pas au prix du jour de reprise.
+        hit = _first_missed_hit(df, pos, _last_processed_date(account))
+        if hit is not None:
+            bar, date = hit
         if float(bar["Low"]) <= pos["stop"]:
             px = min(float(bar["Open"]), pos["stop"])
             t = sell(account, sym, px, date, "stop")
